@@ -43,7 +43,7 @@ npx vitest run -t "만점"                     # 테스트 이름으로 필터
 
 - `src/data/questions/{basic,valuation,finance,law_ethics}.json` (카테고리 코드 BASIC / VALUATION / FINANCE / LAW_ETHICS). 스키마는 PRD '문제 데이터' 참고.
 - `src/data/questionBank.ts`가 로드하며 `lib/questionSchema.ts`로 검증한다. 스키마 오류·중복 id·`reviewed: false` 문제는 출제에서 빠진다. 프로덕션 빌드는 `vite.config.ts`의 플러그인이 검수 완료 문제만 번들에 넣는다(개발 서버·테스트는 전체).
-- 출시 기준 검증은 `lib/questionAudit.ts` + `scripts/validate-questions.ts`: 카테고리당 100문제, 난이도 1/2/3 = 30/50/20, `CODE-###` id, 중복 문제, 보기 4개 서로 다름, 보기 순서 의존 표현, LAW_ETHICS의 `lawAsOf`(YYYY-MM). 문제를 추가·수정한 뒤에는 `npm run validate:questions && npm run test`.
+- 출시 기준 검증은 `lib/questionAudit.ts` + `scripts/validate-questions.ts`: 카테고리당 최소 100문제, 난이도 1/2/3 각각 최소 30/50/20(검수 여부와 관계없이 센다. 비율이 30/50/20%에서 5%p 넘게 벗어나면 경고), `CODE-###` id, 중복 문제, 보기 4개 서로 다름, 보기 순서 의존 표현, LAW_ETHICS의 `lawAsOf`(YYYY-MM). 문제를 추가·수정한 뒤에는 `npm run validate:questions && npm run test`.
 - 검수: `/review`에서 고른 id로 `npm run review:approve -- …`(`lib/reviewApproval.ts`). 검수 완료가 20개 미만인 카테고리는 카테고리 화면에서 '준비 중'(`MIN_REVIEWED_TO_PLAY`).
 - 보기를 섞으므로 "모두 옳다", "①과 ②" 같은 보기 순서에 의존하는 표현은 금지 (테스트로 검사함). `answerIndex`는 원본 순서 기준이라 JSON에서 정답이 0번에 몰려 있어도 화면에서는 섞인다.
 - 샘플 40문제(각 001~010)는 `reviewed: true`인 AI 초안, 신규 360문제는 `source: "자체 출제"`, `reviewed: false`. 법규 문제의 근거 조문은 해설에 적는다. 확신도가 낮은 문제와 출처 확인 상태는 `docs/review-notes.md`에 기록한다.

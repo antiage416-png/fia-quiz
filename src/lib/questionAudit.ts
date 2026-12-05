@@ -1,6 +1,7 @@
 /**
  * 문제은행 출시 기준 검사 (scripts/validate-questions.ts에서 사용).
  * 런타임 스키마 검사(questionSchema.ts)에 더해 문제 수·난이도 분포·중복·보기 순서 의존 표현·법령 시점을 본다.
+ * 문제 수와 난이도별 문제 수는 '최소' 기준이다. 문제를 추가해도(검수 전 포함) 출시 기준을 깨지 않는다.
  */
 import { CATEGORY_CODES } from './categories';
 import { isYearMonth, validateQuestion } from './questionSchema';
@@ -13,8 +14,13 @@ export const QUESTION_FILES: Record<CategoryCode, string> = {
   LAW_ETHICS: 'law_ethics.json',
 };
 
-export const EXPECTED_PER_CATEGORY = 100;
-export const EXPECTED_DIFFICULTY: Record<Difficulty, number> = { 1: 30, 2: 50, 3: 20 };
+/** 카테고리당 최소 문제 수 */
+export const MIN_PER_CATEGORY = 100;
+/** 카테고리당 난이도별 최소 문제 수 (하30·중50·상20) */
+export const MIN_DIFFICULTY: Record<Difficulty, number> = { 1: 30, 2: 50, 3: 20 };
+/** 난이도 비율 목표. 문제를 추가해 목표에서 이만큼(비율) 넘게 벗어나면 경고한다 */
+export const DIFFICULTY_SHARE_TARGET: Record<Difficulty, number> = { 1: 0.3, 2: 0.5, 3: 0.2 };
+export const DIFFICULTY_SHARE_TOLERANCE = 0.05;
 /** 정답 위치 쏠림 경고 기준 (한 위치의 비율). 기대값은 25% */
 export const ANSWER_SHARE_WARN = { min: 0.15, max: 0.35 };
 
@@ -60,7 +66,7 @@ export interface AuditResult {
 }
 
 export interface AuditOptions {
-  /** false면 문제 수·난이도 분포를 오류 대신 경고로 본다 (작성 중간 점검용) */
+  /** false면 최소 문제 수·난이도별 최소 문제 수 미달을 오류 대신 경고로 본다 (작성 중간 점검용) */
   requireComplete: boolean;
 }
 
@@ -140,16 +146,28 @@ export function auditQuestions(files: readonly QuestionFileInput[], options: Aud
       if (typeof q.subtopic === 'string') report.subtopics[q.subtopic] = (report.subtopics[q.subtopic] ?? 0) + 1;
     });
 
-    if (report.count !== EXPECTED_PER_CATEGORY) {
-      countProblem.push({ file, id: '-', reason: `문제 수 ${report.count}개 (기대 ${EXPECTED_PER_CATEGORY}개)` });
+    if (report.count < MIN_PER_CATEGORY) {
+      countProblem.push({ file, id: '-', reason: `문제 수 ${report.count}개 (최소 ${MIN_PER_CATEGORY}개)` });
     }
     for (const d of [1, 2, 3] as const) {
-      if (report.difficulty[d] !== EXPECTED_DIFFICULTY[d]) {
+      if (report.difficulty[d] < MIN_DIFFICULTY[d]) {
         countProblem.push({
           file,
           id: '-',
-          reason: `난이도 ${d} 문제 ${report.difficulty[d]}개 (기대 ${EXPECTED_DIFFICULTY[d]}개)`,
+          reason: `난이도 ${d} 문제 ${report.difficulty[d]}개 (최소 ${MIN_DIFFICULTY[d]}개)`,
         });
+      }
+    }
+    if (report.count > 0) {
+      for (const d of [1, 2, 3] as const) {
+        const share = report.difficulty[d] / report.count;
+        if (Math.abs(share - DIFFICULTY_SHARE_TARGET[d]) > DIFFICULTY_SHARE_TOLERANCE + 1e-9) {
+          warnings.push({
+            file,
+            id: '-',
+            reason: `난이도 ${d} 비율 ${(share * 100).toFixed(0)}% (목표 ${DIFFICULTY_SHARE_TARGET[d] * 100}% ± ${DIFFICULTY_SHARE_TOLERANCE * 100}%p)`,
+          });
+        }
       }
     }
     if (report.count >= 20) {
@@ -166,9 +184,9 @@ export function auditQuestions(files: readonly QuestionFileInput[], options: Aud
   for (const c of missing) issues.push({ file: QUESTION_FILES[c], id: '-', reason: '파일이 없습니다.' });
 
   const total = reports.reduce((sum, r) => sum + r.count, 0);
-  const expectedTotal = EXPECTED_PER_CATEGORY * CATEGORY_CODES.length;
-  if (total !== expectedTotal) {
-    countProblem.push({ file: '(전체)', id: '-', reason: `총 ${total}문제 (기대 ${expectedTotal}문제)` });
+  const minTotal = MIN_PER_CATEGORY * CATEGORY_CODES.length;
+  if (total < minTotal) {
+    countProblem.push({ file: '(전체)', id: '-', reason: `총 ${total}문제 (최소 ${minTotal}문제)` });
   }
 
   return { issues, warnings, reports, total };

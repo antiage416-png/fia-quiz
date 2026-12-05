@@ -107,7 +107,7 @@ npm run dev                  # http://localhost:5173
 | `npm run build` | 문제 검증 → 타입 검사 → 프로덕션 빌드(`dist/`) |
 | `npm run preview` | 빌드 결과를 로컬에서 확인 (http://localhost:4173) |
 | `npm run test` | 전체 테스트 |
-| `npm run validate:questions` | 문제은행 검증 (카테고리당 100문제, 난이도 30/50/20 등) |
+| `npm run validate:questions` | 문제은행 검증 (카테고리당 최소 100문제, 난이도별 최소 30/50/20 등) |
 | `npm run review:approve -- <id> ...` | 문제를 검수 완료로 표시 |
 
 ## 환경 변수

@@ -1,7 +1,7 @@
 /**
  * 문제은행 검증. 사용법:
- *   npm run validate:questions                       # 출시 기준 (카테고리당 100문제, 난이도 30/50/20)
- *   npm run validate:questions -- --allow-incomplete # 작성 중: 문제 수·난이도 분포는 경고만
+ *   npm run validate:questions                       # 출시 기준 (카테고리당 최소 100문제, 난이도별 최소 30/50/20)
+ *   npm run validate:questions -- --allow-incomplete # 작성 중: 최소 문제 수 미달은 경고만
  * 오류가 있으면 파일명·문제 id·사유를 출력하고 종료 코드 1로 끝난다.
  */
 import { readFileSync } from 'node:fs';
@@ -24,5 +24,5 @@ const files: QuestionFileInput[] = CATEGORY_CODES.map((category) => {
 
 const result = auditQuestions(files, { requireComplete: !allowIncomplete });
 console.log(formatReport(result));
-if (allowIncomplete) console.log('(--allow-incomplete: 문제 수·난이도 분포는 경고로만 표시)');
+if (allowIncomplete) console.log('(--allow-incomplete: 최소 문제 수·난이도별 최소 문제 수 미달은 경고로만 표시)');
 process.exitCode = result.issues.length > 0 ? 1 : 0;

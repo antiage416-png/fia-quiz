@@ -38,14 +38,39 @@ describe('auditQuestions', () => {
     expect(result.reports[0]).toMatchObject({ count: 100, difficulty: { 1: 30, 2: 50, 3: 20 }, answerIndex: [25, 25, 25, 25] });
   });
 
-  it('문제 수·난이도 분포가 틀리면 오류, --allow-incomplete면 경고', () => {
+  it('문제 수·난이도별 문제 수가 최소 기준에 못 미치면 오류, --allow-incomplete면 경고', () => {
     const input = files((d) => d.BASIC.pop());
     expect(reasons(input)).toEqual(
-      expect.arrayContaining(['-: 문제 수 99개 (기대 100개)', '-: 난이도 3 문제 19개 (기대 20개)', '-: 총 399문제 (기대 400문제)']),
+      expect.arrayContaining(['-: 문제 수 99개 (최소 100개)', '-: 난이도 3 문제 19개 (최소 20개)', '-: 총 399문제 (최소 400문제)']),
     );
     const loose = auditQuestions(input, { requireComplete: false });
     expect(loose.issues).toEqual([]);
     expect(loose.warnings.length).toBeGreaterThan(0);
+  });
+
+  it('최소 기준을 넘겨 문제를 추가해도 오류가 아니다 (검수 전 문제 포함)', () => {
+    const input = files((d) => {
+      d.BASIC.push({ ...d.BASIC[0], id: 'BASIC-101', question: 'BASIC 추가 문제', difficulty: 2, reviewed: false });
+    });
+    const result = auditQuestions(input, strict);
+    expect(result.issues).toEqual([]);
+    expect(result.warnings).toEqual([]);
+    expect(result.total).toBe(401);
+    expect(result.reports[0]).toMatchObject({ count: 101, difficulty: { 1: 30, 2: 51, 3: 20 } });
+  });
+
+  it('추가한 문제로 난이도 비율이 목표에서 5%p 넘게 벗어나면 경고 (오류는 아님)', () => {
+    const input = files((d) => {
+      for (let i = 101; i <= 120; i++) {
+        d.FINANCE.push({ ...d.FINANCE[0], id: `FINANCE-${i}`, question: `FINANCE 추가 문제 ${i}`, difficulty: 1 });
+      }
+    });
+    const result = auditQuestions(input, strict);
+    expect(result.issues).toEqual([]);
+    // 하 50/120 ≈ 42%, 중 50/120 ≈ 42%
+    expect(result.warnings.map((w) => w.reason)).toEqual(
+      expect.arrayContaining(['난이도 1 비율 42% (목표 30% ± 5%p)', '난이도 2 비율 42% (목표 50% ± 5%p)']),
+    );
   });
 
   it('id 형식 오류·파일 간 id 중복', () => {
