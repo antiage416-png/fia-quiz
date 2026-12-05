@@ -1198,5 +1198,22 @@
     "explanation": "재투자율 = g ÷ ROIC = 4% ÷ 10% = 40%이다. 따라서 FCFF = NOPAT × (1 - 0.4)이며, 성장률만 높이고 재투자를 반영하지 않으면 가치가 과대평가된다.",
     "source": "자체 출제",
     "reviewed": true
+  },
+  {
+    "id": "FINANCE-101",
+    "category": "FINANCE",
+    "subtopic": "기업가치평가",
+    "difficulty": 1,
+    "question": "주가를 주당매출액(SPS)으로 나눈 상대가치 지표는?",
+    "choices": [
+      "PSR",
+      "PER",
+      "PBR",
+      "PCR"
+    ],
+    "answerIndex": 0,
+    "explanation": "PSR(주가매출액비율) = 주가 ÷ 주당매출액이며, 매출액은 적자 기업도 양수라서 이익 기반 배수를 쓰기 어려울 때 대안으로 쓰인다. PER은 주당순이익, PBR은 주당순자산, PCR은 주당현금흐름으로 주가를 나눈다.",
+    "source": "자체 출제",
+    "reviewed": false
   }
 ]
