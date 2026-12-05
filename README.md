@@ -103,6 +103,7 @@ npm run dev                  # http://localhost:5173
 | 명령 | 하는 일 |
 | --- | --- |
 | `npm run dev` | 개발 서버 (`/review` 문제 검수 화면 포함) |
+| `npm run dev:lan` | 개발 서버를 같은 Wi-Fi의 다른 기기에서도 열리게 켬. Windows에서는 `start-server.bat` 더블클릭으로도 실행 |
 | `npm run build` | 문제 검증 → 타입 검사 → 프로덕션 빌드(`dist/`) |
 | `npm run preview` | 빌드 결과를 로컬에서 확인 (http://localhost:4173) |
 | `npm run test` | 전체 테스트 |
