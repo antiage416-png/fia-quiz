@@ -47,7 +47,7 @@ npx vitest run -t "만점"                     # 테스트 이름으로 필터
 - 검수: `/review`에서 고른 id로 `npm run review:approve -- …`(`lib/reviewApproval.ts`). 검수 완료가 20개 미만인 카테고리는 카테고리 화면에서 '준비 중'(`MIN_REVIEWED_TO_PLAY`).
 - 보기를 섞으므로 "모두 옳다", "①과 ②" 같은 보기 순서에 의존하는 표현은 금지 (테스트로 검사함). `answerIndex`는 원본 순서 기준이라 JSON에서 정답이 0번에 몰려 있어도 화면에서는 섞인다.
 - 샘플 40문제(각 001~010)는 `reviewed: true`인 AI 초안, 신규 360문제는 `source: "자체 출제"`, `reviewed: false`. 법규 문제의 근거 조문은 해설에 적는다. 확신도가 낮은 문제와 출처 확인 상태는 `docs/review-notes.md`에 기록한다.
-- 최상급 표현 점검은 `/quiz-validate`, 번호 구간 검토는 `/quiz-range`, 새 문제 추가는 `/quiz-add <카테고리> <난이도>`(`reviewed: false`로 추가), 정답 정확성 검증은 `/quiz-check [카테고리]`. 플레이 통계는 `/quiz-stats`(스냅숏은 `docs/stats/`), 온라인 랭킹 조회·점검은 `/quiz-leaderboard`(삭제는 SQL Editor용 쿼리만 만들고 직접 지우지 않는다). 명령 파일(`.claude/commands/*.md`)의 위치 인자는 0부터 센다(`$0`이 첫 번째 인자).
+- 최상급 표현 점검은 `/quiz-validate`, 번호 구간 검토는 `/quiz-range`, 새 문제 추가는 `/quiz-add <카테고리> <난이도>`(`reviewed: false`로 추가), 정답 정확성 검증은 `/quiz-check [카테고리]`, 매일 보강(분포 진단 → 중복 체크 → 추가 → 검증 → `backups/questions/` 백업, 단계 실패 시 중단)은 `/quiz-daily [개수] [카테고리]`. 플레이 통계는 `/quiz-stats`(스냅숏은 `docs/stats/`), 선생님 모드(학생별 성적 비교)는 `/teacher-mode [기간]`이 `/teacher-roster`(명단) → 수집 → `/teacher-scores` → `/teacher-compare` → `/teacher-alert` → `/teacher-report`(마크다운 + `teacher.local/reports/teacher_report.html`) → (선택) `/export-report`(HTML → 표별 CSV·Edge/Chrome 헤드리스 PDF, `teacher.local/exports/`)를 차례로 실행한다. 집계 규칙은 전부 `scripts/teacher.py`(표준 라이브러리만, 읽기 전용)에 두고, 명단·캐시·보고서는 학생 실명이 들어가므로 gitignore된 `teacher.local/`에만 둔다(예시 `docs/teacher-roster.example.json`). 온라인 랭킹 조회·점검은 `/quiz-leaderboard`(삭제는 SQL Editor용 쿼리만 만들고 직접 지우지 않는다). 명령 파일(`.claude/commands/*.md`)의 위치 인자는 0부터 센다(`$0`이 첫 번째 인자).
 
 ## Supabase
 
