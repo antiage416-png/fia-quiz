@@ -129,7 +129,7 @@
     "answerIndex": 2,
     "explanation": "기하평균수익률 = √[(1 + 1.0) × (1 - 0.5)] - 1 = √1 - 1 = 0%이다. 산술평균 (100% - 50%) ÷ 2 = 25%는 실제 누적성과(원금 그대로)를 과대평가한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-012",
@@ -141,7 +141,7 @@
     "answerIndex": 3,
     "explanation": "Var(aX + b) = a²·Var(X)이다. 상수 b는 분산에 영향을 주지 않으므로 Var(Y) = 3² × 4 = 36이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-013",
@@ -153,7 +153,7 @@
     "answerIndex": 2,
     "explanation": "기대수익률 = 0.5 × 20% + 0.3 × 10% + 0.2 × (-10%) = 10% + 3% - 2% = 11%이다. 6.67%는 확률을 무시하고 단순평균한 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-014",
@@ -165,7 +165,7 @@
     "answerIndex": 3,
     "explanation": "기대수익률은 0.5 × 10% + 0.5 × (-10%) = 0%이다. 분산 = 0.5 × (0.1)² + 0.5 × (-0.1)² = 0.01이고, 표준편차 = √0.01 = 0.1 = 10%이다. 1%는 분산을 표준편차로 착각한 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-015",
@@ -177,7 +177,7 @@
     "answerIndex": 1,
     "explanation": "변동계수 = 표준편차 ÷ 기대수익률 = 12% ÷ 8% = 1.5이다. 기대수익률 한 단위당 위험을 나타내며 작을수록 상대적으로 유리하다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-016",
@@ -189,7 +189,7 @@
     "answerIndex": 2,
     "explanation": "상관계수 = 공분산 ÷ (σA × σB) = 0.006 ÷ (0.1 × 0.2) = 0.006 ÷ 0.02 = 0.3이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-017",
@@ -201,7 +201,7 @@
     "answerIndex": 3,
     "explanation": "이항분포의 기댓값은 np = 10 × 0.4 = 4, 분산은 np(1 - p) = 10 × 0.4 × 0.6 = 2.4이다. 1.55는 표준편차(√2.4 ≈ 1.55)이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-018",
@@ -213,7 +213,7 @@
     "answerIndex": 1,
     "explanation": "표준화하면 Z = (0% - 10%) ÷ 5% = -2이므로 P(Z ≤ -2) ≈ 0.023, 약 2.3%이다. 16%는 Z = -1일 때의 확률이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-019",
@@ -225,7 +225,7 @@
     "answerIndex": 2,
     "explanation": "중심극한정리는 표본 크기가 커질수록 표본평균의 분포가 정규분포에 가까워진다는 정리이다. 대수의 법칙은 표본평균이 모평균에 수렴한다는 내용으로, 분포의 모양을 말하지 않는다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-020",
@@ -237,7 +237,7 @@
     "answerIndex": 3,
     "explanation": "표본평균의 표준오차 = σ ÷ √n = 20 ÷ √100 = 20 ÷ 10 = 2이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-021",
