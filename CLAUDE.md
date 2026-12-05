@@ -47,7 +47,7 @@ npx vitest run -t "만점"                     # 테스트 이름으로 필터
 - 검수: `/review`에서 고른 id로 `npm run review:approve -- …`(`lib/reviewApproval.ts`). 검수 완료가 20개 미만인 카테고리는 카테고리 화면에서 '준비 중'(`MIN_REVIEWED_TO_PLAY`).
 - 보기를 섞으므로 "모두 옳다", "①과 ②" 같은 보기 순서에 의존하는 표현은 금지 (테스트로 검사함). `answerIndex`는 원본 순서 기준이라 JSON에서 정답이 0번에 몰려 있어도 화면에서는 섞인다.
 - 샘플 40문제(각 001~010)는 `reviewed: true`인 AI 초안, 신규 360문제는 `source: "자체 출제"`, `reviewed: false`. 법규 문제의 근거 조문은 해설에 적는다. 확신도가 낮은 문제와 출처 확인 상태는 `docs/review-notes.md`에 기록한다.
-- 최상급 표현 점검은 `/quiz-validate`, 번호 구간 검토는 `/quiz-range`, 새 문제 추가는 `/quiz-add <카테고리> <난이도>`(`reviewed: false`로 추가). 명령 파일(`.claude/commands/*.md`)의 위치 인자는 0부터 센다(`$0`이 첫 번째 인자).
+- 최상급 표현 점검은 `/quiz-validate`, 번호 구간 검토는 `/quiz-range`, 새 문제 추가는 `/quiz-add <카테고리> <난이도>`(`reviewed: false`로 추가), 정답 정확성 검증은 `/quiz-check [카테고리]`. 플레이 통계는 `/quiz-stats`(스냅숏은 `docs/stats/`), 온라인 랭킹 조회·점검은 `/quiz-leaderboard`(삭제는 SQL Editor용 쿼리만 만들고 직접 지우지 않는다). 명령 파일(`.claude/commands/*.md`)의 위치 인자는 0부터 센다(`$0`이 첫 번째 인자).
 
 ## Supabase
 
