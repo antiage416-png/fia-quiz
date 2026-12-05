@@ -129,7 +129,7 @@
     "answerIndex": 1,
     "explanation": "제로성장 배당할인모형: P = D ÷ k = 1,000원 ÷ 0.08 = 12,500원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-012",
@@ -141,7 +141,7 @@
     "answerIndex": 2,
     "explanation": "다음 기 배당 D1 = 1,000 × 1.04 = 1,040원이고, P0 = D1 ÷ (k - g) = 1,040 ÷ (0.09 - 0.04) = 20,800원이다. 20,000원은 D0를 그대로 넣은 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-013",
@@ -153,7 +153,7 @@
     "answerIndex": 1,
     "explanation": "3년 후 배당 D3 = 1,200 × 1.05 = 1,260원이므로 2년 후 주가 P2 = 1,260 ÷ (0.10 - 0.05) = 25,200원이다. P0 = 1,000 ÷ 1.1 + (1,200 + 25,200) ÷ 1.1² ≈ 909.1 + 21,818.2 ≈ 22,727원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-014",
@@ -165,7 +165,7 @@
     "answerIndex": 2,
     "explanation": "PER(P0 ÷ E1) = 배당성향 ÷ (k - g)이다. 성장률 g가 오르면 분모가 작아져 PER이 높아진다. 요구수익률이나 베타가 오르면 k가 커져 PER이 낮아진다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-015",
@@ -177,7 +177,7 @@
     "answerIndex": 3,
     "explanation": "PBR = 주가 ÷ 주당순자산 = (주가 ÷ EPS) × (EPS ÷ 주당순자산) = PER × ROE = 10 × 0.12 = 1.2배이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-016",
@@ -189,7 +189,7 @@
     "answerIndex": 1,
     "explanation": "PBR(주가순자산비율) = 주가 ÷ 주당순자산이다. PER은 주당순이익, PSR은 주당매출액으로 나눈다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-017",
@@ -201,7 +201,7 @@
     "answerIndex": 2,
     "explanation": "EV는 주주와 채권자 모두의 청구권 가치로, 시가총액에 순차입금을 더해 구한다. 현금성자산은 차입금 상환에 쓸 수 있으므로 차입금에서 뺀다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-018",
@@ -213,7 +213,7 @@
     "answerIndex": 3,
     "explanation": "PER = 주가 ÷ EPS = 30,000원 ÷ 2,500원 = 12배이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-019",
@@ -225,7 +225,7 @@
     "answerIndex": 1,
     "explanation": "무성장 가치 = EPS ÷ k = 1,000 ÷ 0.10 = 10,000원이다. PVGO = 주가 - 무성장 가치 = 15,000 - 10,000 = 5,000원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-020",
@@ -237,7 +237,7 @@
     "answerIndex": 2,
     "explanation": "유보한 이익은 ROE로 재투자되는데, ROE가 요구수익률보다 낮으면 재투자가 가치를 깎는다(PVGO < 0). 따라서 성장률은 오르지만 배당 감소 효과가 더 커서 주가가 하락한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-021",
@@ -249,7 +249,7 @@
     "answerIndex": 3,
     "explanation": "매년 잔여이익 = (ROE - k) × 장부가치 = (15% - 10%) × 10,000 = 500원이고, 그 현재가치는 500 ÷ 0.10 = 5,000원이다. 가치 = 장부가치 + 잔여이익 현재가치 = 15,000원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-022",
@@ -261,7 +261,7 @@
     "answerIndex": 1,
     "explanation": "내재가치가 시장가격보다 높으면 시장이 주식을 낮게 평가(과소평가)한 것이므로 매수를 고려할 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-023",
@@ -273,7 +273,7 @@
     "answerIndex": 2,
     "explanation": "FCFE는 채권자 몫을 뺀 뒤 주주에게 귀속되는 현금흐름이므로 자기자본비용으로 할인한다. 기업 전체 현금흐름인 FCFF는 WACC로 할인한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-024",
@@ -285,7 +285,7 @@
     "answerIndex": 3,
     "explanation": "PEG = PER ÷ 이익성장률(%)이다. 성장률 차이를 반영해 PER을 비교할 수 있게 해 준다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-025",
@@ -297,7 +297,7 @@
     "answerIndex": 1,
     "explanation": "PEG = PER ÷ 성장률(%) = 15 ÷ 10 = 1.5이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-026",
@@ -309,7 +309,7 @@
     "answerIndex": 2,
     "explanation": "P = D1 ÷ (k - g)이므로 분모가 0.04에서 0.05로 커진다. 새 주가 ÷ 기존 주가 = 0.04 ÷ 0.05 = 0.8이므로 주가는 20% 하락한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-027",
@@ -321,7 +321,7 @@
     "answerIndex": 3,
     "explanation": "q > 1이면 자산을 새로 사서 설치하는 비용보다 시장이 그 자산에 매기는 가치가 크므로 투자를 늘릴 유인이 생긴다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-028",
@@ -333,7 +333,7 @@
     "answerIndex": 1,
     "explanation": "배당수익률 = 주당배당금 ÷ 주가 = 1,500 ÷ 50,000 = 3%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-029",
@@ -345,7 +345,7 @@
     "answerIndex": 2,
     "explanation": "EPS = 300억원 ÷ 1,000만 주 = 3,000원, 적정 주가 = 3,000원 × 10 = 30,000원이다. 시가총액 = 30,000원 × 1,000만 주 = 3,000억원이며, 순이익 × PER로 바로 구해도 같다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-030",
@@ -357,7 +357,7 @@
     "answerIndex": 3,
     "explanation": "P0 ÷ E1 = 배당성향 ÷ (k - g) = 0.4 ÷ (0.10 - 0.06) = 10배이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-031",
@@ -369,7 +369,7 @@
     "answerIndex": 1,
     "explanation": "기업가치 = 100억 ÷ (0.07 - 0.02) = 2,000억원이다. 주주가치 = 2,000억 - 500억 = 1,500억원, 주당 가치 = 1,500억 ÷ 1,000만 주 = 15,000원이다. 20,000원은 순차입금을 빼지 않은 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-032",
@@ -381,7 +381,7 @@
     "answerIndex": 2,
     "explanation": "배당할인모형은 미래 배당을 요구수익률로 할인해 내재가치를 구하는 절대가치평가 모형이다. 유사기업 배수 비교는 상대가치평가이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-033",
@@ -393,7 +393,7 @@
     "answerIndex": 3,
     "explanation": "가격 = 10,000 ÷ 1.05 ≈ 9,523.8원이다. 9,500원은 할인율로 단순 차감한 값으로, 만기수익률 방식과 다르다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-034",
@@ -405,7 +405,7 @@
     "answerIndex": 1,
     "explanation": "표면이자가 시장이 요구하는 수익률보다 많으면 투자자가 그만큼 더 비싸게 사려 하므로 가격이 액면가보다 높다. 두 이자율이 같으면 액면가와 같다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-035",
@@ -417,7 +417,7 @@
     "answerIndex": 2,
     "explanation": "경상수익률 = 연 이자 ÷ 채권 가격 = 500 ÷ 9,000 ≈ 5.56%이다. 5%는 표면이자율(액면 기준)이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-036",
@@ -429,7 +429,7 @@
     "answerIndex": 3,
     "explanation": "가격 = 600 ÷ 1.05 + 10,600 ÷ 1.05² ≈ 571.4 + 9,614.5 ≈ 10,186원이다. 표면이자율이 만기수익률보다 높아 액면가보다 비싸게(할증) 거래된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-037",
@@ -441,7 +441,7 @@
     "answerIndex": 0,
     "explanation": "만기수익률(YTM)은 채권을 만기까지 보유할 때의 내부수익률로, 가격 = 미래 현금흐름의 현재가치가 되게 하는 할인율이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-038",
@@ -453,7 +453,7 @@
     "answerIndex": 1,
     "explanation": "현금흐름 현재가치는 1년차 100 ÷ 1.1 ≈ 90.9, 2년차 1,100 ÷ 1.21 ≈ 909.1, 가격 1,000(액면 1,000 기준)이다. 듀레이션 = (1 × 90.9 + 2 × 909.1) ÷ 1,000 ≈ 1.91년이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-039",
@@ -465,7 +465,7 @@
     "answerIndex": 2,
     "explanation": "수정듀레이션 = 맥컬리 듀레이션 ÷ (1 + 만기수익률) = 5 ÷ 1.04 ≈ 4.81이다. 4.76은 5%로 나눈 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-040",
@@ -477,7 +477,7 @@
     "answerIndex": 3,
     "explanation": "이표채는 만기 전에 이자 현금흐름이 있어 가중평균 회수기간인 듀레이션이 만기보다 짧다. 만기에만 현금흐름이 있는 무이표채는 듀레이션과 만기가 같다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-041",
@@ -489,7 +489,7 @@
     "answerIndex": 0,
     "explanation": "만기수익률이 높으면 먼 미래 현금흐름의 현재가치 비중이 더 크게 줄어들어 가중평균 기간인 듀레이션이 짧아진다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-042",
@@ -501,7 +501,7 @@
     "answerIndex": 1,
     "explanation": "-6 × 0.01 + 0.5 × 50 × 0.01² = -0.06 + 0.0025 = -0.0575, 즉 -5.75%이다. 볼록성 효과가 듀레이션만으로 추정한 하락폭(-6%)을 줄여 준다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-043",
@@ -513,7 +513,7 @@
     "answerIndex": 2,
     "explanation": "면역전략은 금리가 오르면 가격은 떨어지지만 재투자수익은 늘어나는 상쇄 관계를 이용해, 듀레이션을 투자기간에 맞춰 목표 수익을 지키는 전략이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-044",
@@ -525,7 +525,7 @@
     "answerIndex": 3,
     "explanation": "바벨형은 유동성을 위한 단기채와 수익성을 위한 장기채에 양극단으로 투자한다. 사다리형은 만기별로 고르게, 불릿형은 특정 만기에 집중해 투자한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-045",
@@ -537,7 +537,7 @@
     "answerIndex": 0,
     "explanation": "우상향 곡선에서는 시간이 지나 잔존만기가 짧아지면 더 낮은 수익률이 적용되어 가격이 오른다. 이 효과(롤링 효과)를 얻으려고 장기채를 사서 만기 전에 파는 것이 수익률곡선 타기 전략이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-046",
@@ -549,7 +549,7 @@
     "answerIndex": 1,
     "explanation": "신용 스프레드는 발행자의 부도위험 등에 대한 보상으로, 신용도가 낮을수록 커진다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-047",
@@ -561,7 +561,7 @@
     "answerIndex": 2,
     "explanation": "신용등급이 떨어지면 투자자가 요구하는 신용 스프레드가 커져 만기수익률이 오르고, 고정된 현금흐름의 현재가치인 채권 가격은 하락한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-048",
@@ -573,7 +573,7 @@
     "answerIndex": 3,
     "explanation": "전환 시 받는 주식 수 = 100,000 ÷ 10,000 = 10주이고, 전환가치 = 10주 × 12,000원 = 120,000원이다. 패리티 = 120,000 ÷ 100,000 = 120%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-049",
@@ -585,7 +585,7 @@
     "answerIndex": 0,
     "explanation": "금리가 떨어지면 발행자가 상환권을 행사할 가능성이 커져, 채권 가격이 상환가격 근처에서 더 오르지 못한다. 이 구간에서 가격-수익률 곡선이 오목해지는 것을 음의 볼록성이라 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-050",
@@ -597,7 +597,7 @@
     "answerIndex": 1,
     "explanation": "상환청구권은 투자자에게 유리한 권리이므로 그 가치만큼 채권 가격이 높고 만기수익률은 낮다. 반대로 발행자에게 유리한 수의상환권이 붙으면 만기수익률이 높다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-051",
@@ -609,7 +609,7 @@
     "answerIndex": 2,
     "explanation": "각 현금흐름을 해당 만기의 현물이자율로 할인한다. 500 ÷ 1.03 + 10,500 ÷ 1.04² ≈ 485.4 + 9,707.8 ≈ 10,193원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-052",
@@ -621,7 +621,7 @@
     "answerIndex": 3,
     "explanation": "만기가 길수록 현금흐름이 먼 미래에 있어 할인율 변화의 영향을 더 크게 받는다(말킬의 채권가격 정리). 다만 만기가 길어질수록 증가폭은 점점 줄어든다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-053",
@@ -633,7 +633,7 @@
     "answerIndex": 0,
     "explanation": "가격-수익률 곡선이 원점에 대해 볼록하므로, 같은 폭의 수익률 변화라도 하락할 때의 가격 상승폭이 상승할 때의 가격 하락폭보다 크다(말킬의 정리).",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-054",
@@ -645,7 +645,7 @@
     "answerIndex": 1,
     "explanation": "선물은 거래소에서 표준화된 계약으로 거래되며 청산소가 일일정산과 증거금으로 결제를 보증한다. 선도는 당사자 간 맞춤형 장외계약이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-055",
@@ -657,7 +657,7 @@
     "answerIndex": 2,
     "explanation": "이론가격 = 현물 × [1 + (r - d) × T] = 300 × (1 + 0.04 - 0.01) = 309포인트이다. 312는 배당을 빼지 않은 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-056",
@@ -669,7 +669,7 @@
     "answerIndex": 3,
     "explanation": "선물가격 > 현물가격인 정상적인 보유비용 구조를 콘탱고, 그 반대(선물가격 < 현물가격)를 백워데이션이라 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-057",
@@ -681,7 +681,7 @@
     "answerIndex": 0,
     "explanation": "헤지 계약 수 = 포트폴리오 금액 × 베타 ÷ 선물 1계약 금액 = 100억 × 1.2 ÷ 2억 = 60계약이다. 보유 현물의 하락 위험을 막아야 하므로 선물을 매도한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-058",
@@ -693,7 +693,7 @@
     "answerIndex": 1,
     "explanation": "최소분산 헤지비율 = 상관계수 × (현물 표준편차 ÷ 선물 표준편차) = 0.8 × 2% ÷ 2.5% = 0.64이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-059",
@@ -705,7 +705,7 @@
     "answerIndex": 2,
     "explanation": "증거금이 유지증거금 아래로 내려가면 마진콜이 발생하고, 개시증거금 수준까지 추가증거금을 넣어야 한다. 납부하지 않으면 포지션이 반대매매될 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-060",
@@ -717,7 +717,7 @@
     "answerIndex": 3,
     "explanation": "선물이 고평가되어 있으면 비싼 선물을 팔고 싼 현물을 사 만기에 가격이 수렴할 때 차익을 얻는다. 이를 현물 매수 기준으로 매수차익거래라 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-061",
@@ -729,7 +729,7 @@
     "answerIndex": 0,
     "explanation": "풋옵션 매수자는 프리미엄을 내고 기초자산을 행사가격에 팔 권리를 얻는다. 의무는 매도자에게 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-062",
@@ -741,7 +741,7 @@
     "answerIndex": 1,
     "explanation": "콜옵션 내재가치 = max(기초자산 가격 - 행사가격, 0) = max(120 - 100, 0) = 20이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-063",
@@ -753,7 +753,7 @@
     "answerIndex": 2,
     "explanation": "풋옵션은 기초자산 가격이 행사가격보다 낮을 때 행사 가치가 있으므로 내가격이다. 내재가치는 100 - 90 = 10이며 음수가 될 수 없다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-064",
@@ -765,7 +765,7 @@
     "answerIndex": 3,
     "explanation": "내재가치 = 110 - 100 = 10이고, 시간가치 = 프리미엄 - 내재가치 = 15 - 10 = 5이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-065",
@@ -777,7 +777,7 @@
     "answerIndex": 0,
     "explanation": "옵션 매수자는 손실이 프리미엄으로 제한되고 이익은 크게 날 수 있으므로, 변동성이 커지면 콜과 풋의 가치가 함께 오른다(베가 > 0).",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-066",
@@ -789,7 +789,7 @@
     "answerIndex": 1,
     "explanation": "이자율이 오르면 미래에 낼 행사가격의 현재가치가 작아져 콜 매수자에게 유리하고, 행사가격을 받는 풋 매수자에게는 불리하다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-067",
@@ -801,7 +801,7 @@
     "answerIndex": 2,
     "explanation": "델타는 기초자산 가격 1단위 변화에 대한 옵션 가격 변화이다. 콜옵션 델타는 0~1 사이이며, 등가격 근처에서 약 0.5이다(블랙-숄즈 모형에서는 0.5보다 약간 크다).",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-068",
@@ -813,7 +813,7 @@
     "answerIndex": 3,
     "explanation": "콜 매도 포지션의 델타 = -0.6 × 100 = -60이다. 이를 0으로 만들려면 델타가 1인 기초자산을 60단위 매수한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-069",
@@ -825,7 +825,7 @@
     "answerIndex": 0,
     "explanation": "감마는 델타의 민감도(옵션 가격의 2차 민감도)이다. 베가는 변동성, 세타는 시간 경과, 로는 이자율에 대한 민감도이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-070",
@@ -837,7 +837,7 @@
     "answerIndex": 1,
     "explanation": "만기가 가까워질수록 남은 기회가 줄어 시간가치가 감소한다. 이를 시간가치 소멸이라 하며 매수 포지션의 세타는 대체로 음수이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-071",
@@ -849,7 +849,7 @@
     "answerIndex": 2,
     "explanation": "위험중립확률 p = (1.05 - 0.9) ÷ (1.2 - 0.9) = 0.5이다. 만기 가치는 상승 시 20, 하락 시 0이므로 콜 가치 = (0.5 × 20 + 0.5 × 0) ÷ 1.05 ≈ 9.52이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-072",
@@ -861,7 +861,7 @@
     "answerIndex": 3,
     "explanation": "스트래들 매수는 두 옵션의 프리미엄 합보다 가격이 크게 오르거나 내리면 이익이 난다. 가격 변동이 작으면 프리미엄만큼 손실을 본다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-073",
@@ -873,7 +873,7 @@
     "answerIndex": 0,
     "explanation": "커버드 콜은 콜 프리미엄으로 추가 수익을 얻는 대신 주가가 크게 오를 때의 이익을 행사가격 수준으로 제한한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-074",
@@ -885,7 +885,7 @@
     "answerIndex": 1,
     "explanation": "주가가 95 아래로 떨어지면 풋을 행사해 95에 팔 수 있다. 최대 손실 = (매수가 100 - 행사가격 95) + 프리미엄 3 = 8이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-075",
@@ -897,7 +897,7 @@
     "answerIndex": 2,
     "explanation": "콜 강세 스프레드는 기초자산 가격이 오를 때 이익을 보되, 높은 행사가격 콜을 팔아 비용을 줄이는 대신 최대 이익을 제한한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-076",
@@ -909,7 +909,7 @@
     "answerIndex": 3,
     "explanation": "고정금리 지급자는 지급액이 고정된 채 받는 변동금리가 오르므로 이익을 본다. 그래서 고정금리 지급 스왑은 금리 상승 위험의 헤지 수단으로 쓰인다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-077",
@@ -921,7 +921,7 @@
     "answerIndex": 0,
     "explanation": "ELS는 주식이나 주가지수에 연계된 파생결합증권으로, 발행 시 정한 상환 조건에 따라 수익이 결정된다. ETF는 집합투자증권이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-078",
@@ -933,7 +933,7 @@
     "answerIndex": 1,
     "explanation": "DLS는 ELS와 구조가 비슷하지만 기초자산이 주가 이외의 금리, 환율, 원자재, 신용 등이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-079",
@@ -945,7 +945,7 @@
     "answerIndex": 2,
     "explanation": "ELW는 옵션을 증권 형태로 만들어 거래소에서 사고팔 수 있게 한 상품으로, 콜 ELW와 풋 ELW가 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-080",
@@ -957,7 +957,7 @@
     "answerIndex": 3,
     "explanation": "ETN은 증권회사가 자기 신용으로 발행하는 파생결합증권으로, 발행사가 부도나면 손실을 볼 수 있고 만기가 있다. 자산운용사가 발행하고 신탁재산이 분리 보관되는 상품은 ETF이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-081",
@@ -969,7 +969,7 @@
     "answerIndex": 0,
     "explanation": "원금보장형은 만기에 원금이 되도록 채권(할인채 등)에 투자하고 남은 금액으로 옵션을 사서 수익을 낸다. ELS는 예금자보호 대상이 아니며 원금 보장도 발행사 신용에 달려 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-082",
@@ -981,7 +981,7 @@
     "answerIndex": 1,
     "explanation": "스텝다운형은 평가일마다 조기상환 기준가격이 단계적으로 낮아지며, 기준을 충족하면 원금과 약정 수익을 받고 끝난다. 충족하지 못하면 다음 평가일로 넘어간다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-083",
@@ -993,7 +993,7 @@
     "answerIndex": 2,
     "explanation": "여러 기초자산형 ELS는 대개 워스트 퍼포머(가장 나쁜 성과의 기초자산) 기준으로 상환 조건을 판단한다. 기초자산이 늘수록 조건 미충족 가능성이 커져 제시 수익률도 높아진다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-084",
@@ -1005,7 +1005,7 @@
     "answerIndex": 3,
     "explanation": "투자자는 하락 위험을 떠안는 대가로 높은 쿠폰을 받는다. 기초자산이 녹인 배리어 아래로 떨어지면 손실이 생기는 구조가 녹인 풋옵션 매도와 같으며, 그 프리미엄이 쿠폰의 원천이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-085",
@@ -1017,7 +1017,7 @@
     "answerIndex": 0,
     "explanation": "ELW 가격 ÷ 전환비율 = 500 ÷ 0.1 = 5,000원이 기초자산 1주에 대한 권리 가격이다. 기어링 = 50,000 ÷ 5,000 = 10배로, 같은 돈으로 주식보다 10배 많은 기초자산에 노출된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-086",
@@ -1029,7 +1029,7 @@
     "answerIndex": 1,
     "explanation": "ELS는 증권회사 등 장외파생상품 투자매매업 인가를 받은 금융투자업자가 자기 신용으로 발행한다. 자산운용회사는 ELS에 투자하는 펀드(ELF)를 운용한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-087",
@@ -1041,7 +1041,7 @@
     "answerIndex": 2,
     "explanation": "ELD는 은행 정기예금에 주가 연계 수익 구조를 붙인 예금 상품으로, 예금자보호 한도 안에서 보호된다. ELS와 ELF는 예금자보호 대상이 아니다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-088",
@@ -1053,7 +1053,7 @@
     "answerIndex": 3,
     "explanation": "ELF는 ELS 등을 편입해 운용하는 펀드로, 수익증권 형태로 판매된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-089",
@@ -1065,7 +1065,7 @@
     "answerIndex": 0,
     "explanation": "ELW는 발행사가 지정한 유동성공급자(LP)가 호가를 내 거래가 가능하도록 한다. LP의 호가 범위와 의무는 거래소 규정에서 정한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-090",
@@ -1077,7 +1077,7 @@
     "answerIndex": 1,
     "explanation": "콜 ELW는 살 권리이므로 기초자산 가격이 오를수록 가치가 커지고, 팔 권리인 풋 ELW는 가치가 작아진다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-091",
@@ -1089,7 +1089,7 @@
     "answerIndex": 2,
     "explanation": "ELS 쿠폰은 투자자가 사실상 매도한 옵션의 프리미엄에서 나온다. 변동성이 크면 그 옵션 가치가 커져 쿠폰이 높아진다. 녹인 배리어나 조기상환 기준을 낮추거나 기초자산 수를 줄이면 투자자 위험이 줄어 쿠폰이 낮아진다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-092",
@@ -1101,7 +1101,7 @@
     "answerIndex": 3,
     "explanation": "노녹인형은 기간 중 하락 여부와 상관없이 만기 평가 가격으로만 판단한다. 만기상환 기준에 못 미치면 기초자산 하락률만큼 손실이 날 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-093",
@@ -1113,7 +1113,7 @@
     "answerIndex": 0,
     "explanation": "기초자산이 40% 하락했으므로 원금의 40%를 잃는다. 상환금액 = 1,000만원 × 60% = 600만원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-094",
@@ -1125,7 +1125,7 @@
     "answerIndex": 1,
     "explanation": "리자드형은 일반 스텝다운 구조에 '도마뱀 꼬리 자르기'처럼 탈출 기회를 더한 것이다. 정해진 평가일에 조기상환 기준에 못 미쳐도 그때까지 특정 배리어 아래로 하락한 적이 없으면 상환해 준다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-095",
@@ -1137,7 +1137,7 @@
     "answerIndex": 2,
     "explanation": "ELS는 중도상환을 청구할 수 있지만, 그 시점의 공정가액에서 수수료를 빼고 지급하므로 원금보다 적을 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-096",
@@ -1149,7 +1149,7 @@
     "answerIndex": 3,
     "explanation": "ETN은 거래소에 상장되어 주식처럼 실시간으로 매매할 수 있고, 유동성공급자가 호가를 제공한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-097",
@@ -1161,7 +1161,7 @@
     "answerIndex": 0,
     "explanation": "괴리율 = (시장가격 - 지표가치) ÷ 지표가치이다. 괴리율이 크면 실제 가치보다 비싸게 사거나 싸게 팔 수 있다. 추적오차는 지표가치가 기초지수를 얼마나 잘 따라가는지를 본다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-098",
@@ -1173,7 +1173,7 @@
     "answerIndex": 1,
     "explanation": "예를 들어 지수가 +10%, -10%로 움직이면 지수는 1.1 × 0.9 = 0.99(-1%)이지만 2배 상품은 1.2 × 0.8 = 0.96(-4%)으로, 2배인 -2%보다 더 나쁘다. 매일 배율을 재조정해 생기는 복리 효과 때문이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-099",
@@ -1185,7 +1185,7 @@
     "answerIndex": 2,
     "explanation": "기초자산 1주에 대한 권리 비용 = 300원 ÷ 0.1 = 3,000원이다. 손익분기점 = 행사가격 + 3,000원 = 53,000원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "VALUATION-100",
@@ -1197,6 +1197,6 @@
     "answerIndex": 3,
     "explanation": "ELS는 발행사의 무보증 채무이므로 발행사 신용위험에 노출되고 예금자보호 대상이 아니다. 원금비보장형은 기초자산 가격에 따라 원금 손실도 날 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   }
 ]

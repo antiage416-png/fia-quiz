@@ -129,7 +129,7 @@
     "answerIndex": 1,
     "explanation": "K-IFRS 전체 재무제표는 재무상태표, 포괄손익계산서, 자본변동표, 현금흐름표, 주석으로 구성된다. 이익잉여금처분계산서는 상법 등에 따라 주석 등으로 공시할 수 있지만 K-IFRS 재무제표 구성요소는 아니다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-012",
@@ -141,7 +141,7 @@
     "answerIndex": 2,
     "explanation": "유동자산은 보고기간 말부터 12개월 이내(또는 정상영업주기 내)에 현금화되거나 소비될 자산이다. 매출채권이 대표적이고, 건물·영업권은 비유동자산이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-013",
@@ -153,7 +153,7 @@
     "answerIndex": 3,
     "explanation": "유동부채는 보고기간 말부터 12개월 이내에 결제할 부채이다. 매입채무가 대표적이며, 이연법인세부채는 K-IFRS에서 유동부채로 분류하지 않는다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-014",
@@ -165,7 +165,7 @@
     "answerIndex": 1,
     "explanation": "발생주의는 현금 흐름과 관계없이 거래가 발생한 기간에 수익과 비용을 인식한다. 재무제표는 현금흐름표를 제외하고 발생주의로 작성한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-015",
@@ -177,7 +177,7 @@
     "answerIndex": 2,
     "explanation": "5단계는 (1) 계약 식별 → (2) 수행의무 식별 → (3) 거래가격 산정 → (4) 거래가격을 수행의무에 배분 → (5) 수행의무를 이행할 때 수익 인식 순서이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-016",
@@ -189,7 +189,7 @@
     "answerIndex": 3,
     "explanation": "선입선출법은 먼저 산 싼 재고가 먼저 팔린 것으로 보므로 물가 상승기에 매출원가가 작고 이익이 크며, 기말재고는 최근 가격으로 평가된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-017",
@@ -201,7 +201,7 @@
     "answerIndex": 1,
     "explanation": "K-IFRS는 후입선출법을 허용하지 않는다. 개별법(구별되는 재고), 선입선출법, 가중평균법을 쓸 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-018",
@@ -213,7 +213,7 @@
     "answerIndex": 2,
     "explanation": "정액법 감가상각비 = (취득원가 - 잔존가치) ÷ 내용연수 = (1,000만 - 100만) ÷ 5 = 180만원이다. 200만원은 잔존가치를 빼지 않은 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-019",
@@ -225,7 +225,7 @@
     "answerIndex": 3,
     "explanation": "정률법은 매년 장부금액에 일정률을 곱하므로 초기 장부금액이 클 때 상각비가 크고 점차 줄어든다(가속상각). 정액법은 매년 같다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-020",
@@ -237,7 +237,7 @@
     "answerIndex": 1,
     "explanation": "이중체감법 상각률 = (1 ÷ 5) × 2 = 40%이고, 1년차 상각비 = 기초 장부금액 1,000만원 × 40% = 400만원이다. 이 방법은 상각률 계산에 잔존가치를 빼지 않는다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-021",
@@ -249,7 +249,7 @@
     "answerIndex": 2,
     "explanation": "K-IFRS에서 영업권은 내용연수가 비한정이므로 상각하지 않고, 매년 그리고 손상 징후가 있을 때 손상검사를 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-022",
@@ -261,7 +261,7 @@
     "answerIndex": 3,
     "explanation": "연구단계 지출은 미래 경제적 효익을 확신할 수 없어 발생 즉시 비용 처리한다. 개발단계 지출은 기술적 실현 가능성 등 요건을 모두 충족하면 무형자산(개발비)으로 인식한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-023",
@@ -273,7 +273,7 @@
     "answerIndex": 1,
     "explanation": "충당부채는 지출 시기나 금액이 불확실한 부채이므로 금액이 확정될 필요가 없고 신뢰성 있는 추정이면 된다. 나머지 세 가지는 인식 요건이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-024",
@@ -285,7 +285,7 @@
     "answerIndex": 2,
     "explanation": "포괄손익계산서는 당기순이익에 기타포괄손익을 더한 총포괄손익을 보여 준다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-025",
@@ -297,7 +297,7 @@
     "answerIndex": 3,
     "explanation": "기타포괄손익에는 기타포괄손익-공정가치 측정 금융자산 평가손익, 해외사업장 환산외환차이, 재평가잉여금 등이 있다. 감가상각비·매출원가·이자비용은 당기손익 항목이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-026",
@@ -309,7 +309,7 @@
     "answerIndex": 1,
     "explanation": "자본변동표는 일정 기간 자본 구성요소별 변동(유상증자, 배당, 당기순이익, 기타포괄손익 등)을 보여 준다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-027",
@@ -321,7 +321,7 @@
     "answerIndex": 2,
     "explanation": "자본금은 액면가 × 발행주식 수만 기록하고, 초과 금액은 자본잉여금인 주식발행초과금으로 처리한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-028",
@@ -333,7 +333,7 @@
     "answerIndex": 3,
     "explanation": "자기주식은 자산이 아니라 자본에서 차감하는 항목(자본조정)이다. 현금이 나가고 자본이 같은 금액만큼 줄어든다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-029",
@@ -345,7 +345,7 @@
     "answerIndex": 1,
     "explanation": "차입과 상환, 유상증자, 자기주식 취득처럼 자금 조달과 관련된 현금흐름은 재무활동으로 분류한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-030",
@@ -357,7 +357,7 @@
     "answerIndex": 2,
     "explanation": "매입채무가 늘었다는 것은 비용으로 인식했지만 아직 현금을 지급하지 않았다는 뜻이므로 순이익에 더한다. 매출채권·재고자산 같은 영업자산의 증가는 뺀다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-031",
@@ -369,7 +369,7 @@
     "answerIndex": 3,
     "explanation": "100 + 30(비현금비용) - 20(매출채권 증가) + 10(재고자산 감소) - 5(매입채무 감소) = 115억원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-032",
@@ -381,7 +381,7 @@
     "answerIndex": 1,
     "explanation": "이자비용 = 기초 장부금액 × 유효이자율이다. 할인발행 시 유효이자율이 표면이자율보다 높아 이자비용이 표면이자보다 크고, 할인차금 상각으로 장부금액이 늘어나 이자비용도 점점 커진다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-033",
@@ -393,7 +393,7 @@
     "answerIndex": 2,
     "explanation": "K-IFRS 제1116호는 리스이용자의 운용·금융리스 구분을 없애고, 원칙적으로 모든 리스에 대해 사용권자산과 리스부채를 인식하도록 했다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-034",
@@ -405,7 +405,7 @@
     "answerIndex": 3,
     "explanation": "계속기업 가정은 기업이 청산하지 않고 영업을 계속한다고 보는 전제로, 자산을 청산가치가 아닌 원가 등으로 측정하는 근거가 된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-035",
@@ -417,7 +417,7 @@
     "answerIndex": 1,
     "explanation": "손실충당금은 매출채권에서 차감하는 평가 계정이므로 손실충당금을 늘리면 매출채권 순액이 줄고, 같은 금액만큼 손상차손(비용)을 인식한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-036",
@@ -429,7 +429,7 @@
     "answerIndex": 2,
     "explanation": "재무상태표는 보고기간 말이라는 한 시점의 재무상태를 보여 준다. 포괄손익계산서·현금흐름표·자본변동표는 일정 기간의 변동을 보여 준다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-037",
@@ -441,7 +441,7 @@
     "answerIndex": 3,
     "explanation": "매출총이익 = 매출액 - 매출원가 = 500 - 300 = 200억원이다. 판매비와관리비까지 빼면 영업이익(100억원)이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-038",
@@ -453,7 +453,7 @@
     "answerIndex": 1,
     "explanation": "영업이익 = 매출액 - 매출원가 - 판매비와관리비 = 500 - 300 - 100 = 100억원이다. 이자비용은 영업외(금융)비용이므로 영업이익 계산에 넣지 않는다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-039",
@@ -465,7 +465,7 @@
     "answerIndex": 2,
     "explanation": "재평가로 인한 증가액은 기타포괄손익으로 인식해 자본의 재평가잉여금으로 쌓는다. 다만 과거에 같은 자산의 재평가감소액을 당기손익으로 인식했다면 그만큼은 당기손익으로 인식한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-040",
@@ -477,7 +477,7 @@
     "answerIndex": 3,
     "explanation": "연결재무제표는 지배기업과 종속기업을 하나의 경제적 실체로 보고 종속기업의 자산·부채를 전부 합산한다. 지배기업 소유주 외의 몫은 자본 안에 비지배지분으로 따로 표시한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-041",
@@ -489,7 +489,7 @@
     "answerIndex": 0,
     "explanation": "관계기업 투자는 지분법으로 회계처리한다. 피투자기업 순이익 중 지분율만큼 투자주식 장부금액과 당기손익에 반영한다. 지배력이 있으면 연결한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-042",
@@ -501,7 +501,7 @@
     "answerIndex": 1,
     "explanation": "부채비율 = 부채 ÷ 자기자본 × 100 = 300 ÷ 200 × 100 = 150%이다. 60%는 총자산 대비 부채비율(300 ÷ 500)이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-043",
@@ -513,7 +513,7 @@
     "answerIndex": 2,
     "explanation": "당좌비율 = (유동자산 - 재고자산) ÷ 유동부채 × 100 = (300 - 100) ÷ 200 × 100 = 100%이다. 150%는 유동비율이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-044",
@@ -525,7 +525,7 @@
     "answerIndex": 3,
     "explanation": "ROA = 당기순이익 ÷ 총자산 × 100 = 50 ÷ 1,000 × 100 = 5%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-045",
@@ -537,7 +537,7 @@
     "answerIndex": 0,
     "explanation": "매출채권회전율 = 1,200 ÷ 200 = 6회이고, 평균 회수기간 = 365 ÷ 6 ≈ 60.8일이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-046",
@@ -549,7 +549,7 @@
     "answerIndex": 1,
     "explanation": "유동비율과 당좌비율의 차이는 재고자산에서 나온다. 유동부채 대비 재고자산이 150%에 이를 만큼 커서, 재고를 빨리 현금화하지 못하면 단기 채무 상환이 어려울 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-047",
@@ -561,7 +561,7 @@
     "answerIndex": 2,
     "explanation": "이자보상비율 = 영업이익 ÷ 이자비용 = 90 ÷ 30 = 3배이다. 영업이익으로 이자비용을 3번 갚을 수 있다는 뜻이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-048",
@@ -573,7 +573,7 @@
     "answerIndex": 3,
     "explanation": "현금전환주기 = 재고 보유기간 + 매출채권 회수기간 - 매입채무 지급기간 = 40 + 30 - 25 = 45일이다. 70일은 매입채무를 빼지 않은 정상영업주기이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-049",
@@ -585,7 +585,7 @@
     "answerIndex": 0,
     "explanation": "ROE = 순이익률 × 총자산회전율 × 재무레버리지이므로 재무레버리지 = 15% ÷ (5% × 1.5) = 2배이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-050",
@@ -597,7 +597,7 @@
     "answerIndex": 1,
     "explanation": "분자(유동자산)와 분모(유동부채)가 같은 금액만큼 줄면, 비율이 100%보다 클 때는 비율이 오른다. 예: 300 ÷ 200 = 150%에서 50을 갚으면 250 ÷ 150 ≈ 167%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-051",
@@ -609,7 +609,7 @@
     "answerIndex": 2,
     "explanation": "EBITDA는 이자, 세금, 감가상각비, 무형자산상각비를 빼기 전 이익으로, 영업이익(EBIT 근사치)에 비현금성 상각비를 더해 구한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-052",
@@ -621,7 +621,7 @@
     "answerIndex": 3,
     "explanation": "배당성향 = 주당배당금 ÷ 주당순이익 = 500 ÷ 2,000 = 25%이다. 나머지 75%는 사내유보율이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-053",
@@ -633,7 +633,7 @@
     "answerIndex": 0,
     "explanation": "자기자본비율 = 자기자본 ÷ 총자산 × 100 = 400 ÷ 1,000 × 100 = 40%이다. 60%는 부채 ÷ 총자산이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-054",
@@ -645,7 +645,7 @@
     "answerIndex": 1,
     "explanation": "재무비율은 과거 장부 자료에 기초하고, 감가상각·재고평가 방법 등 회계정책 차이와 업종 특성, 인플레이션의 영향을 받으므로 해석에 주의가 필요하다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-055",
@@ -657,7 +657,7 @@
     "answerIndex": 2,
     "explanation": "손익분기점 판매량 = 고정비 ÷ 단위당 공헌이익 = 600억 ÷ (100만 - 70만) = 600억 ÷ 30만 = 20만 개이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-056",
@@ -669,7 +669,7 @@
     "answerIndex": 3,
     "explanation": "DFL = 영업이익 ÷ (영업이익 - 이자비용) = 100 ÷ 80 = 1.25이다. 영업이익이 1% 변할 때 세전이익(주당순이익)이 1.25% 변한다는 뜻이다. 5는 이자보상비율이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-057",
@@ -681,7 +681,7 @@
     "answerIndex": 0,
     "explanation": "매출액증가율 = (당기 매출액 - 전기 매출액) ÷ 전기 매출액 = 200 ÷ 800 = 25%이다. 20%는 당기 매출액을 기준으로 잘못 나눈 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-058",
@@ -693,7 +693,7 @@
     "answerIndex": 1,
     "explanation": "ROE = 순이익률 × 총자산회전율 × (총자산 ÷ 자기자본)이므로 재무레버리지가 커지면 ROE가 오른다. 다만 부채가 늘면 재무위험도 함께 커진다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-059",
@@ -705,7 +705,7 @@
     "answerIndex": 2,
     "explanation": "재고자산회전율이 낮으면 재고가 판매되기까지 오래 걸린다는 뜻으로, 과잉 재고나 팔리지 않는 진부화 재고가 있을 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-060",
@@ -717,7 +717,7 @@
     "answerIndex": 3,
     "explanation": "순운전자본 = 유동자산 - 유동부채로, 단기 지급능력과 영업에 묶인 자금 규모를 나타낸다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-061",
@@ -729,7 +729,7 @@
     "answerIndex": 0,
     "explanation": "매출액영업이익률 = 영업이익 ÷ 매출액 × 100 = 80 ÷ 1,000 × 100 = 8%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-062",
@@ -741,7 +741,7 @@
     "answerIndex": 1,
     "explanation": "부채비율은 자본구조의 안정성을 보는 비율이다. ROE는 수익성, 총자산회전율은 활동성, 매출액증가율은 성장성 비율이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-063",
@@ -753,7 +753,7 @@
     "answerIndex": 2,
     "explanation": "활동성 비율은 자산을 얼마나 효율적으로 쓰는지 보는 회전율 지표이다. 유동비율·이자보상비율은 안정성, ROA는 수익성 비율이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-064",
@@ -765,7 +765,7 @@
     "answerIndex": 3,
     "explanation": "기본 EPS = (당기순이익 - 우선주 배당금) ÷ 가중평균 유통보통주식 수 = (120억 - 20억) ÷ 1,000만 주 = 1,000원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-065",
@@ -777,7 +777,7 @@
     "answerIndex": 0,
     "explanation": "ROE = 당기순이익 ÷ 자기자본 × 100 = 30 ÷ 200 × 100 = 15%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-066",
@@ -789,7 +789,7 @@
     "answerIndex": 1,
     "explanation": "부채비율이 높을수록 고정적인 이자·원금 상환 부담이 커서 이익 변동이나 금리 상승에 취약하다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-067",
@@ -801,7 +801,7 @@
     "answerIndex": 2,
     "explanation": "매입채무회전율 = 600 ÷ 50 = 12회이고, 평균 지급기간 = 365 ÷ 12 ≈ 30.4일이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-068",
@@ -813,7 +813,7 @@
     "answerIndex": 3,
     "explanation": "유동자산과 유동부채가 같은 금액만큼 줄 때 비율이 100%보다 작으면 비율은 더 낮아진다. 예: 80 ÷ 100 = 80%에서 20을 갚으면 60 ÷ 80 = 75%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-069",
@@ -825,7 +825,7 @@
     "answerIndex": 0,
     "explanation": "총자산회전율 = 매출액 ÷ 평균 총자산 = 1,500 ÷ 1,000 = 1.5회이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-070",
@@ -837,7 +837,7 @@
     "answerIndex": 1,
     "explanation": "이익은 나는데 영업현금흐름이 계속 음수라면 매출채권 회수 지연, 재고 누적 등으로 이익이 현금으로 바뀌지 않는 것이다. 공격적인 수익 인식 가능성도 점검해야 한다. 감가상각비는 영업현금흐름을 늘리는 방향이고, 차입금 상환은 재무활동이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-071",
@@ -849,7 +849,7 @@
     "answerIndex": 2,
     "explanation": "예측기간 이후 현금흐름을 영구성장 모형 등으로 한꺼번에 평가한 값을 잔존가치(계속가치, terminal value)라 하며, 기업가치에서 큰 비중을 차지한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-072",
@@ -861,7 +861,7 @@
     "answerIndex": 3,
     "explanation": "잔존가치 = 다음 해 FCFF ÷ (WACC - 성장률) = 110 ÷ (0.08 - 0.03) = 2,200억원이다. 1,375억원은 성장률을 무시한 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-073",
@@ -873,7 +873,7 @@
     "answerIndex": 0,
     "explanation": "NOPAT = EBIT × (1 - 법인세율) = 200 × 0.75 = 150억원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-074",
@@ -885,7 +885,7 @@
     "answerIndex": 1,
     "explanation": "FCFF = NOPAT + 감가상각비 - 자본적지출 - 순운전자본 증가 = 150 + 40 - 60 - 10 = 120억원이다. 140억원은 순운전자본 증가를 빼지 않은 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-075",
@@ -897,7 +897,7 @@
     "answerIndex": 2,
     "explanation": "자기자본비용 = 3% + 1.5 × 6% = 12%이다. WACC = 0.7 × 12% + 0.3 × 5% × (1 - 0.2) = 8.4% + 1.2% = 9.6%이다. 9.9%는 절세효과를 빼먹은 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-076",
@@ -909,7 +909,7 @@
     "answerIndex": 3,
     "explanation": "βL = βU × [1 + (1 - t) × D/E] = 1.0 × (1 + 0.8 × 0.5) = 1.4이다. 1.5는 법인세를 무시한 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-077",
@@ -921,7 +921,7 @@
     "answerIndex": 0,
     "explanation": "EVA = 세후영업이익 - 투하자본 × WACC이다. WACC보다 수익률이 낮은 투자는 자본비용보다 적게 벌어 EVA를 줄인다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-078",
@@ -933,7 +933,7 @@
     "answerIndex": 1,
     "explanation": "MVA = 기업의 시장가치 - 투하자본으로, 이론적으로 미래 EVA의 현재가치 합과 같다. 세후영업이익에서 자본비용을 뺀 값은 EVA이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-079",
@@ -945,7 +945,7 @@
     "answerIndex": 2,
     "explanation": "EV = 50억 × 8 = 400억원이고, 주주가치 = EV - 순차입금 = 400 - 100 = 300억원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-080",
@@ -957,7 +957,7 @@
     "answerIndex": 3,
     "explanation": "청산가치는 계속기업을 전제하지 않고 자산을 처분할 때의 가치이다. 계속기업가치가 청산가치보다 낮으면 청산하는 편이 유리할 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-081",
@@ -969,7 +969,7 @@
     "answerIndex": 0,
     "explanation": "PER = 주가 ÷ EPS이므로 EPS가 음수면 배수가 음수가 되어 비교에 쓸 수 없다. 이때는 PSR, EV/EBITDA, PBR 등을 대신 쓴다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-082",
@@ -981,7 +981,7 @@
     "answerIndex": 1,
     "explanation": "분모가 0 이하가 되어 가치가 무한대나 음수가 된다. 영구성장률은 장기 경제성장률 수준 이하로, WACC보다 충분히 낮게 잡아야 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-083",
@@ -993,7 +993,7 @@
     "answerIndex": 2,
     "explanation": "WACC는 미래 FCFF의 할인율이므로 높아지면 현재가치가 작아져 기업가치가 하락한다. 잔존가치는 할인율에 특히 민감하다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-084",
@@ -1005,7 +1005,7 @@
     "answerIndex": 3,
     "explanation": "기업가치 = 영업가치 + 비영업자산 = 1,100억원이고, 주주가치 = 기업가치 - 순차입금 = 1,100 - 300 = 800억원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-085",
@@ -1017,7 +1017,7 @@
     "answerIndex": 0,
     "explanation": "APV법은 먼저 FCFF를 무부채 자기자본비용으로 할인해 무부채 기업가치를 구하고, 여기에 이자 절세효과 등 자금조달 효과의 현재가치를 따로 더한다. 자본구조가 바뀌는 경우(LBO 등)에 유용하다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-086",
@@ -1029,7 +1029,7 @@
     "answerIndex": 1,
     "explanation": "자산가치 접근법은 순자산(장부가치 또는 공정가치로 조정한 값)으로 가치를 구한다. 수익가치 접근법은 미래 이익·현금흐름을, 상대가치 접근법은 유사기업 배수를 쓴다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-087",
@@ -1041,7 +1041,7 @@
     "answerIndex": 2,
     "explanation": "EBITDA는 감가상각비와 이자비용을 빼기 전 이익이고 EV는 부채를 포함하므로, 감가상각 정책이나 부채 비중이 다른 기업끼리 비교하기 좋다. 다만 자본적지출 차이를 반영하지 못하고, 주주가치를 구하려면 순차입금을 빼야 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-088",
@@ -1053,7 +1053,7 @@
     "answerIndex": 3,
     "explanation": "적정 주가 = BPS × 유사기업 PBR = 25,000원 × 1.2 = 30,000원이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-089",
@@ -1065,7 +1065,7 @@
     "answerIndex": 0,
     "explanation": "기업가치 = 100 ÷ 1.1 + (110 + 2,000) ÷ 1.1² ≈ 90.9 + 1,743.8 ≈ 1,834.7억원이다. 2,210억원은 할인하지 않은 단순 합계이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-090",
@@ -1077,7 +1077,7 @@
     "answerIndex": 1,
     "explanation": "인플레이션을 포함한 명목 현금흐름에는 명목 할인율을 써야 하며, 현금흐름이 누구에게 귀속되는지(FCFF → WACC, FCFE → 자기자본비용)도 할인율과 맞춰야 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-091",
@@ -1089,7 +1089,7 @@
     "answerIndex": 2,
     "explanation": "FCFE = 당기순이익 + 감가상각비 - 자본적지출 - 순운전자본 증가 + 순차입 = 80 + 20 - 30 - 10 + 15 = 75억원이다. 60억원은 순차입을 반영하지 않은 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-092",
@@ -1101,7 +1101,7 @@
     "answerIndex": 3,
     "explanation": "FCFF는 채권자와 주주 모두의 몫이다. 여기서 채권자에게 가는 세후 이자를 빼고, 새로 빌린 순차입금은 주주가 쓸 수 있으므로 더하면 FCFE가 된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-093",
@@ -1113,7 +1113,7 @@
     "answerIndex": 0,
     "explanation": "잔존가치는 먼 미래 현금흐름을 한 숫자로 요약하므로, 영구성장률이나 WACC를 조금만 바꿔도 기업가치가 크게 달라진다. 민감도 분석으로 가정의 영향을 함께 보여 주는 것이 좋다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-094",
@@ -1125,7 +1125,7 @@
     "answerIndex": 1,
     "explanation": "배수는 성장성과 위험 등을 반영한 시장의 평가이므로, 특성이 다른 기업의 배수를 쓰면 가치가 왜곡된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-095",
@@ -1137,7 +1137,7 @@
     "answerIndex": 2,
     "explanation": "연결 EV에는 종속기업의 가치가 100% 포함되므로, 지배기업 주주의 몫을 구하려면 순차입금과 함께 비지배지분 가치도 빼야 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-096",
@@ -1149,7 +1149,7 @@
     "answerIndex": 3,
     "explanation": "시가총액은 시장이 평가한 자기자본 가치로, 주가에 상장주식 수를 곱해 구한다. 자산총계 - 부채총계는 장부상 자기자본이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-097",
@@ -1161,7 +1161,7 @@
     "answerIndex": 0,
     "explanation": "WACC는 자금 제공자가 지금 투자할 때 요구하는 수익률의 가중평균이어야 하므로, 현재 시장에서 평가된 가치나 앞으로 유지할 목표 자본구조를 가중치로 쓴다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-098",
@@ -1173,7 +1173,7 @@
     "answerIndex": 1,
     "explanation": "배수법 잔존가치 = 마지막 해 EBITDA × 배수 = 100억 × 7 = 700억원이다. 이 값을 다시 현재가치로 할인해 기업가치에 더한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-099",
@@ -1185,7 +1185,7 @@
     "answerIndex": 2,
     "explanation": "실물옵션 평가는 경영 유연성의 가치를 옵션 가격결정 원리로 평가한다. 전통적 DCF는 이런 선택권 가치를 충분히 반영하지 못할 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "FINANCE-100",
@@ -1197,6 +1197,6 @@
     "answerIndex": 3,
     "explanation": "재투자율 = g ÷ ROIC = 4% ÷ 10% = 40%이다. 따라서 FCFF = NOPAT × (1 - 0.4)이며, 성장률만 높이고 재투자를 반영하지 않으면 가치가 과대평가된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   }
 ]

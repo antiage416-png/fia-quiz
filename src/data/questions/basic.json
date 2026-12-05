@@ -249,7 +249,7 @@
     "answerIndex": 1,
     "explanation": "제1종 오류는 참인 귀무가설을 기각하는 오류이며, 그 확률의 상한이 유의수준(α)이다. 거짓인 귀무가설을 기각하지 못하는 것은 제2종 오류이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-022",
@@ -261,7 +261,7 @@
     "answerIndex": 2,
     "explanation": "p-값(0.03)이 유의수준(0.05)보다 작으므로 귀무가설을 기각한다. p-값은 귀무가설이 참이라는 가정에서 관측값 이상으로 극단적인 결과가 나올 확률이며, 가설이 참일 확률이 아니다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-023",
@@ -273,7 +273,7 @@
     "answerIndex": 3,
     "explanation": "신뢰구간의 폭은 (임계값) × σ ÷ √n에 비례한다. 표본 크기(n)를 늘리면 폭이 좁아지고, 신뢰수준을 높이면 임계값이 커져 폭이 넓어진다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-024",
@@ -285,7 +285,7 @@
     "answerIndex": 1,
     "explanation": "t분포는 0을 중심으로 좌우대칭이고 표준정규분포보다 꼬리가 두껍다. 자유도가 커질수록 표준정규분포에 가까워진다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-025",
@@ -297,7 +297,7 @@
     "answerIndex": 2,
     "explanation": "오른쪽 꼬리의 큰 값들이 평균을 끌어올리므로 양의 왜도 분포에서는 대체로 평균 > 중앙값 > 최빈값 순서가 된다. 좌우대칭이면 세 값이 같다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-026",
@@ -309,7 +309,7 @@
     "answerIndex": 3,
     "explanation": "초과첨도(첨도 - 3)가 양수이면 급첨 분포로, 극단값이 정규분포보다 자주 나타난다. 금융자산 수익률은 대체로 급첨 분포를 보인다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-027",
@@ -321,7 +321,7 @@
     "answerIndex": 1,
     "explanation": "다중공선성은 독립변수끼리 강하게 상관되어 각 변수의 개별 효과를 구분하기 어려워지는 문제이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-028",
@@ -333,7 +333,7 @@
     "answerIndex": 2,
     "explanation": "다중공선성이 있어도(완전한 공선성이 아니면) OLS 추정량은 불편성을 유지하지만, 분산이 커져 t값이 작아지고 계수가 불안정해진다. 결정계수는 높게 나오면서 개별 계수는 유의하지 않은 경우가 많다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-029",
@@ -345,7 +345,7 @@
     "answerIndex": 3,
     "explanation": "오차항의 분산이 일정하지 않은 것을 이분산성이라 한다. 이 경우 OLS 계수 추정치는 불편이지만 표준오차가 왜곡되어 검정 결과를 믿기 어렵다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-030",
@@ -357,7 +357,7 @@
     "answerIndex": 1,
     "explanation": "DW ≈ 2(1 - ρ)이므로 DW가 2에 가까우면 1차 자기상관계수 ρ가 0에 가깝다. 0에 가까우면 양의 자기상관, 4에 가까우면 음의 자기상관을 뜻한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-031",
@@ -369,7 +369,7 @@
     "answerIndex": 2,
     "explanation": "약정상 시계열은 평균과 분산이 일정하고, 두 시점 사이의 공분산이 시점이 아니라 시차에만 의존한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-032",
@@ -381,7 +381,7 @@
     "answerIndex": 3,
     "explanation": "랜덤워크는 Var(Yt) = tσ²으로 분산이 시간에 따라 커지는 단위근 시계열이다. 1차 차분하면 ΔYt = εt로 백색잡음, 즉 정상 시계열이 된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-033",
@@ -393,7 +393,7 @@
     "answerIndex": 0,
     "explanation": "AR(1)은 |φ| < 1이면 충격이 시간이 지나며 사라져 정상 시계열이 된다. φ = 1이면 랜덤워크(단위근), |φ| > 1이면 발산한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-034",
@@ -405,7 +405,7 @@
     "answerIndex": 1,
     "explanation": "결정계수는 변수를 추가하면 줄지 않지만, 조정 결정계수는 자유도 손실을 반영해 설명력이 낮은 변수를 넣으면 감소할 수 있다. 조정 결정계수는 결정계수 이하이며 음수가 될 수도 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-035",
@@ -417,7 +417,7 @@
     "answerIndex": 2,
     "explanation": "기울기 계수 0.5는 X가 1 증가할 때 Y의 추정값이 0.5 증가함을 뜻한다. 절편 2는 X = 0일 때의 추정값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-036",
@@ -429,7 +429,7 @@
     "answerIndex": 3,
     "explanation": "대수의 법칙은 표본 크기가 커질수록 표본평균이 모평균에 수렴한다는 법칙이다. 중심극한정리는 표본평균 분포의 모양(정규분포 근사)에 관한 정리이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-037",
@@ -441,7 +441,7 @@
     "answerIndex": 0,
     "explanation": "Cov(aX, bY) = ab·Cov(X, Y)이므로 Cov(2X, 3Y) = 2 × 3 × 5 = 30이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-038",
@@ -453,7 +453,7 @@
     "answerIndex": 1,
     "explanation": "로그수익률 = ln(110 ÷ 100) = ln 1.1 ≈ 9.53%이다. 이산 수익률 10%보다 항상 작다. 9.09%는 10 ÷ 110으로 기준을 잘못 잡은 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-039",
@@ -465,7 +465,7 @@
     "answerIndex": 2,
     "explanation": "검정력은 1 - β, 즉 대립가설이 참일 때 귀무가설을 올바르게 기각할 확률이다. 귀무가설이 참일 때 기각할 확률은 제1종 오류 확률(α)이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-040",
@@ -477,7 +477,7 @@
     "answerIndex": 3,
     "explanation": "독립사건이면 P(A ∩ B) = P(A) × P(B) = 0.3 × 0.5 = 0.15이다. 0.8은 두 확률을 더한 값, 0.65는 합사건 확률 P(A ∪ B) = 0.3 + 0.5 - 0.15이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-041",
@@ -489,7 +489,7 @@
     "answerIndex": 0,
     "explanation": "지출 측면 GDP = 소비 + 투자 + 정부지출 + 순수출이다. 중간재는 최종재 가치에 이미 포함되므로 따로 더하면 이중 계산이 된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-042",
@@ -501,7 +501,7 @@
     "answerIndex": 1,
     "explanation": "실질 GDP 증가율 ≈ 명목 GDP 증가율 - GDP 디플레이터 상승률 = 5% - 3% = 2%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-043",
@@ -513,7 +513,7 @@
     "answerIndex": 2,
     "explanation": "통화승수 = 통화량 ÷ 본원통화 = (C + D) ÷ (C + R)이다. 분자·분모를 예금 D로 나누면 (0.2 + 1) ÷ (0.2 + 0.1) = 1.2 ÷ 0.3 = 4이다. 10은 현금 보유가 없을 때의 승수(1 ÷ 0.1)이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-044",
@@ -525,7 +525,7 @@
     "answerIndex": 3,
     "explanation": "V와 Y가 일정하면 M과 P는 같은 비율로 움직이므로 통화량이 10% 늘면 물가도 10% 오른다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-045",
@@ -537,7 +537,7 @@
     "answerIndex": 0,
     "explanation": "정부지출 증가가 화폐수요를 늘려 이자율을 높이고, 그 결과 민간투자가 감소하는 것을 구축효과라 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-046",
@@ -549,7 +549,7 @@
     "answerIndex": 1,
     "explanation": "LM곡선이 수직이면 IS곡선을 오른쪽으로 옮겨도 이자율만 오르고 소득은 그대로이다(완전 구축). 반대로 통화정책은 LM곡선을 옮겨 소득을 직접 바꾸므로 효과가 크다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-047",
@@ -561,7 +561,7 @@
     "answerIndex": 2,
     "explanation": "단기 필립스곡선은 인플레이션율이 높을수록 실업률이 낮아지는 상충 관계를 보여 준다. 경제성장률과 실업률의 관계는 오쿤의 법칙이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-048",
@@ -573,7 +573,7 @@
     "answerIndex": 3,
     "explanation": "장기에는 기대인플레이션이 실제 인플레이션에 맞춰 조정되므로 실업률은 자연실업률로 돌아가고, 장기 필립스곡선은 자연실업률에서 수직이 된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-049",
@@ -585,7 +585,7 @@
     "answerIndex": 0,
     "explanation": "상대적 구매력평가설에서 환율 변화율 ≈ 자국 물가상승률 - 외국 물가상승률 = 4% - 1% = 3%이다. 원/달러 환율 상승은 원화 가치 하락을 뜻한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-050",
@@ -597,7 +597,7 @@
     "answerIndex": 1,
     "explanation": "선물환율 = 현물환율 × (1 + 원화 금리) ÷ (1 + 달러 금리) = 1,300 × 1.04 ÷ 1.02 ≈ 1,325.5원이다. 금리가 높은 통화(원화)는 선물환에서 할인되므로 원/달러 선물환율이 현물보다 높다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-051",
@@ -609,7 +609,7 @@
     "answerIndex": 2,
     "explanation": "순수기대이론은 장기금리를 미래 단기금리 기대치의 평균으로 본다. 따라서 우상향 곡선은 단기금리 상승 기대를 뜻한다. 유동성 프리미엄은 유동성선호이론, 시장 분할은 시장분할이론의 설명이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-052",
@@ -621,7 +621,7 @@
     "answerIndex": 3,
     "explanation": "(1 + 0.04)² = (1 + 0.03) × (1 + f)에서 f = 1.0816 ÷ 1.03 - 1 ≈ 5.0%이다. 3.5%는 두 금리의 단순평균으로 잘못 계산한 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-053",
@@ -633,7 +633,7 @@
     "answerIndex": 0,
     "explanation": "테일러 준칙은 정책금리를 인플레이션 갭과 산출 갭에 반응하도록 정한다. 인플레이션율이 목표보다 높으면 금리를 올려 총수요를 억제한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-054",
@@ -645,7 +645,7 @@
     "answerIndex": 1,
     "explanation": "스태그플레이션은 경기 정체(stagnation)와 물가 상승(inflation)이 함께 나타나는 현상으로, 주로 공급 충격에서 비롯된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-055",
@@ -657,7 +657,7 @@
     "answerIndex": 2,
     "explanation": "불리한 공급 충격은 단기 총공급곡선을 왼쪽으로 이동시켜 물가는 오르고 산출은 감소한다. 이것이 스태그플레이션의 전형적인 원인이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-056",
@@ -669,7 +669,7 @@
     "answerIndex": 3,
     "explanation": "리카도 등가정리에서 합리적 가계는 오늘의 감세가 미래의 증세로 돌아올 것을 알고 감세분을 저축한다. 따라서 소비와 총수요는 변하지 않는다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-057",
@@ -681,7 +681,7 @@
     "answerIndex": 0,
     "explanation": "정부지출 승수 = 1 ÷ (1 - 한계소비성향) = 1 ÷ (1 - 0.8) = 5이다. 4는 조세승수의 절댓값 0.8 ÷ 0.2이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-058",
@@ -693,7 +693,7 @@
     "answerIndex": 1,
     "explanation": "정부지출 효과는 100 × 5 = +500, 증세 효과는 -100 × 0.8 ÷ 0.2 = -400이므로 국민소득은 100 증가한다. 이를 균형재정승수 1이라 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-059",
@@ -705,7 +705,7 @@
     "answerIndex": 2,
     "explanation": "상품수지는 서비스수지, 본원소득수지, 이전소득수지와 함께 경상수지를 구성한다. 금융계정은 직접투자·증권투자 같은 금융자산 거래를 기록한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-060",
@@ -717,7 +717,7 @@
     "answerIndex": 3,
     "explanation": "원화 약세(원/달러 환율 상승)면 같은 원화 가격의 수출품이 달러로는 싸져 가격경쟁력이 높아진다. 반대로 수입품 가격, 외채 상환 부담, 해외여행 비용은 원화 기준으로 늘어난다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-061",
@@ -729,7 +729,7 @@
     "answerIndex": 0,
     "explanation": "디플레이션은 물가 수준 자체가 지속적으로 떨어지는 현상이다. 디스인플레이션은 물가가 오르기는 하지만 상승률이 낮아지는 현상이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-062",
@@ -741,7 +741,7 @@
     "answerIndex": 1,
     "explanation": "기준금리 인상은 시장금리를 끌어올려 기존 채권 가격을 떨어뜨리고 대출 수요를 줄인다. 자국 금리가 오르면 해외 자금이 들어올 유인이 커져 통화는 대체로 강세 압력을 받는다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-063",
@@ -753,7 +753,7 @@
     "answerIndex": 2,
     "explanation": "유동성 프리미엄(유동성선호) 이론은 투자자가 가격 변동 위험이 큰 장기채를 보유하는 대가로 프리미엄을 요구한다고 본다. 그래서 단기금리 기대가 일정해도 수익률곡선이 우상향할 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-064",
@@ -765,7 +765,7 @@
     "answerIndex": 3,
     "explanation": "경기는 저점 이후 회복, 확장(호황)을 거쳐 정점에 이른 뒤 후퇴, 수축(불황)으로 이어지는 순환을 반복한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-065",
@@ -777,7 +777,7 @@
     "answerIndex": 0,
     "explanation": "경기적 실업은 불황기에 총수요가 부족해 발생한다. 마찰적 실업은 이직 과정의 일시적 실업, 구조적 실업은 산업구조 변화로 기술이 맞지 않아 생기는 실업이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-066",
@@ -789,7 +789,7 @@
     "answerIndex": 1,
     "explanation": "오쿤의 법칙: (실제 GDP - 잠재 GDP) ÷ 잠재 GDP ≈ -계수 × (실업률 - 자연실업률) = -2 × 1%p = -2%이다. 실제 GDP가 잠재 GDP보다 약 2% 낮다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-067",
@@ -801,7 +801,7 @@
     "answerIndex": 2,
     "explanation": "피셔 관계식에서 실질금리 ≈ 명목금리 - 인플레이션율 = 3% - 4% = -1%이다. 예금의 구매력이 실제로 줄었다는 뜻이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-068",
@@ -813,7 +813,7 @@
     "answerIndex": 3,
     "explanation": "재정확대로 금리 상승 압력이 생기면 자본이 유입되어 자국 통화가 절상되고, 순수출 감소가 재정확대 효과를 완전히 상쇄한다. 이 모형에서 변동환율제의 재정정책은 무력하고 통화정책이 효과적이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-069",
@@ -825,7 +825,7 @@
     "answerIndex": 0,
     "explanation": "절하 직후에는 수출입 물량이 바로 조정되지 않아 수입 가격 상승 효과가 먼저 나타나 경상수지가 악화된다. 이후 물량이 조정되며 개선되는 모양이 J자를 닮아 J커브 효과라 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-070",
@@ -837,7 +837,7 @@
     "answerIndex": 1,
     "explanation": "마샬-러너 조건은 (균형 무역에서 출발할 때) 수출·수입 수요의 가격탄력성 절댓값 합이 1보다 크면 절하가 경상수지를 개선한다는 조건이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-071",
@@ -849,7 +849,7 @@
     "answerIndex": 2,
     "explanation": "포트폴리오 기대수익률은 가중평균이다. 0.6 × 10% + 0.4 × 6% = 6% + 2.4% = 8.4%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-072",
@@ -861,7 +861,7 @@
     "answerIndex": 3,
     "explanation": "분산 = 0.5² × 0.2² + 0.5² × 0.1² + 2 × 0.5 × 0.5 × 0.5 × 0.2 × 0.1 = 0.01 + 0.0025 + 0.005 = 0.0175이고, 표준편차 = √0.0175 ≈ 13.2%이다. 15%는 상관계수가 1일 때의 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-073",
@@ -873,7 +873,7 @@
     "answerIndex": 0,
     "explanation": "상관계수가 -1이면 σp = |wA·σA - wB·σB|이다. wA × 20% = (1 - wA) × 10%를 풀면 wA = 10 ÷ (20 + 10) = 1/3이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-074",
@@ -885,7 +885,7 @@
     "answerIndex": 1,
     "explanation": "효율적 투자선은 같은 위험에서 기대수익률이 최대이거나 같은 기대수익률에서 위험이 최소인 포트폴리오들의 집합이다. 합리적인 위험회피 투자자는 이 선 위의 포트폴리오를 고른다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-075",
@@ -897,7 +897,7 @@
     "answerIndex": 2,
     "explanation": "증권시장선은 개별 자산의 베타와 균형 기대수익률의 관계를 나타낸다. 표준편차를 가로축으로 쓰는 것은 효율적 포트폴리오에 대한 자본시장선(CML)이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-076",
@@ -909,7 +909,7 @@
     "answerIndex": 3,
     "explanation": "CML 기울기는 (E(Rm) - Rf) ÷ σm으로, 시장포트폴리오의 샤프비율, 즉 위험의 시장가격이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-077",
@@ -921,7 +921,7 @@
     "answerIndex": 0,
     "explanation": "샤프비율 = (기대수익률 - 무위험이자율) ÷ 표준편차 = (10% - 2%) ÷ 20% = 0.4이다. 0.5는 무위험이자율을 빼지 않은 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-078",
@@ -933,7 +933,7 @@
     "answerIndex": 1,
     "explanation": "트레이너 비율 = (포트폴리오 수익률 - 무위험이자율) ÷ 베타 = (12% - 2%) ÷ 1.25 = 8%이다. 체계적 위험 1단위당 초과수익을 나타낸다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-079",
@@ -945,7 +945,7 @@
     "answerIndex": 2,
     "explanation": "베타 = Cov(Ri, Rm) ÷ σm² = 0.03 ÷ 0.15² = 0.03 ÷ 0.0225 ≈ 1.33이다. 0.2는 분모에 분산이 아닌 표준편차를 넣은 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-080",
@@ -957,7 +957,7 @@
     "answerIndex": 3,
     "explanation": "경기, 금리, 환율처럼 모든 자산에 공통으로 영향을 주는 체계적 위험은 분산투자로 없앨 수 없다. 개별 기업 고유의 위험은 분산투자로 줄일 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-081",
@@ -969,7 +969,7 @@
     "answerIndex": 0,
     "explanation": "SML 위쪽 자산은 같은 베타에서 균형보다 높은 수익률을 기대할 수 있으므로 가격이 낮게(과소평가) 형성된 것이다. 매수세가 몰리면 가격이 올라 SML로 돌아간다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-082",
@@ -981,7 +981,7 @@
     "answerIndex": 1,
     "explanation": "APT는 차익거래가 없다는 조건에서 기대수익률이 여러 공통 요인에 대한 민감도로 결정된다고 본다. CAPM과 달리 시장포트폴리오나 효용함수에 대한 강한 가정이 필요 없다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-083",
@@ -993,7 +993,7 @@
     "answerIndex": 2,
     "explanation": "포트폴리오 베타는 가중평균이며 무위험자산의 베타는 0이다. 0.5 × 1.2 + 0.3 × 0.8 + 0.2 × 0 = 0.6 + 0.24 = 0.84이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-084",
@@ -1005,7 +1005,7 @@
     "answerIndex": 3,
     "explanation": "위험회피형 투자자는 위험이 커지면 더 높은 기대수익률을 받아야 같은 효용을 느끼므로 무차별곡선이 우상향한다. 위험회피 정도가 클수록 기울기가 가파르다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-085",
@@ -1017,7 +1017,7 @@
     "answerIndex": 0,
     "explanation": "준강형 효율적 시장에서는 과거 주가뿐 아니라 재무제표·공시 등 공개된 모든 정보가 이미 가격에 반영되어 있다. 내부정보까지 반영된 상태는 강형 효율적 시장이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-086",
@@ -1029,7 +1029,7 @@
     "answerIndex": 1,
     "explanation": "NPV > 0이면 투자안이 자본비용을 넘는 가치를 만들어 기업가치를 높이므로 채택한다. 일반적인 현금흐름에서 NPV > 0이면 IRR도 자본비용보다 높다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-087",
@@ -1041,7 +1041,7 @@
     "answerIndex": 2,
     "explanation": "NPV = 1,210 ÷ 1.1 - 1,000 = 1,100 - 1,000 = 100이다. 210은 할인하지 않은 단순 차액이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-088",
@@ -1053,7 +1053,7 @@
     "answerIndex": 3,
     "explanation": "1,000 × (1 + IRR)² = 1,210에서 (1 + IRR)² = 1.21, IRR = 10%이다. 21%는 2년 누적 수익률이고 10.5%는 이를 단순히 2로 나눈 값이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-089",
@@ -1065,7 +1065,7 @@
     "answerIndex": 0,
     "explanation": "NPV법은 중간 현금흐름을 자본비용으로 재투자한다고 가정하고, 여러 투자안의 NPV를 더할 수 있다(가치가산 원칙). IRR법은 IRR로 재투자한다는 비현실적 가정과 규모 차이 무시, 복수 IRR 문제가 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-090",
@@ -1077,7 +1077,7 @@
     "answerIndex": 1,
     "explanation": "법인세·파산비용이 없는 완전자본시장에서는 투자자가 스스로 레버리지를 조절할 수 있어(자가 레버리지) 자본구조가 기업가치에 영향을 주지 않는다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-091",
@@ -1089,7 +1089,7 @@
     "answerIndex": 2,
     "explanation": "이자비용은 세금을 줄여 주므로 영구부채의 이자 절세효과 현재가치 t × D만큼 부채 사용 기업의 가치가 크다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-092",
@@ -1101,7 +1101,7 @@
     "answerIndex": 3,
     "explanation": "MM 제2명제: kE = ρ + (ρ - kD) × D/E = 10% + (10% - 5%) × 1 = 15%이다. 부채가 늘면 주주가 지는 재무위험이 커져 자기자본비용이 오른다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-093",
@@ -1113,7 +1113,7 @@
     "answerIndex": 0,
     "explanation": "DOL = 영업이익 변화율 ÷ 매출액 변화율 = 30% ÷ 10% = 3이다. 고정영업비용 비중이 클수록 DOL이 크다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-094",
@@ -1125,7 +1125,7 @@
     "answerIndex": 1,
     "explanation": "DCL = DOL × DFL = 2 × 1.5 = 3이다. 매출액이 1% 변하면 주당순이익이 3% 변한다는 뜻이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-095",
@@ -1137,7 +1137,7 @@
     "answerIndex": 2,
     "explanation": "주식분할은 1주의 액면가를 나눠 주식 수를 늘리는 것으로, 자본금(주식 수 × 액면가)과 주주별 지분율, 기업가치는 이론적으로 변하지 않는다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-096",
@@ -1149,7 +1149,7 @@
     "answerIndex": 3,
     "explanation": "경영자가 주주 이익보다 자기 이익을 추구할 수 있어 생기는 감시비용, 확증비용, 잔여손실을 대리인 비용이라 한다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-097",
@@ -1161,7 +1161,7 @@
     "answerIndex": 0,
     "explanation": "P0 = D1 ÷ (k - g)를 k에 대해 풀면 k = D1 ÷ P0 + g = 1,000 ÷ 20,000 + 5% = 5% + 5% = 10%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-098",
@@ -1173,7 +1173,7 @@
     "answerIndex": 1,
     "explanation": "표준편차 10%를 만들려면 위험자산 비중 w = 10% ÷ 20% = 0.5이다. 기대수익률 = 3% + 0.5 × (11% - 3%) = 7%이다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-099",
@@ -1185,7 +1185,7 @@
     "answerIndex": 2,
     "explanation": "젠센의 알파 = 실현수익률 - [Rf + β(Rm - Rf)]이다. 양수면 체계적 위험을 감안한 기대수익률보다 초과성과를 냈다는 뜻이다. 베타가 낮으면 시장보다 수익률이 낮아도 알파가 양수일 수 있다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "BASIC-100",
@@ -1197,6 +1197,6 @@
     "answerIndex": 3,
     "explanation": "기대수익률 = Rf + w × (E(R) - Rf) = 2% + 1.5 × (10% - 2%) = 14%이다. 같은 식을 1.5 × 10% - 0.5 × 2% = 14%로 계산해도 된다.",
     "source": "자체 출제",
-    "reviewed": false
+    "reviewed": true
   }
 ]

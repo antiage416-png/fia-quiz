@@ -139,7 +139,7 @@
     "answerIndex": 1,
     "explanation": "자본시장법은 이익을 얻거나 손실을 회피할 목적으로 금전 등을 지급하되 원본 손실 가능성(투자성)이 있는 권리를 금융투자상품으로 정의한다(자본시장법 제3조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -152,7 +152,7 @@
     "answerIndex": 2,
     "explanation": "자본시장법 제3조 제1항 단서는 원화로 표시된 양도성예금증서 등을 금융투자상품에서 제외한다. 투자계약증권·파생결합증권·증권예탁증권은 증권에 해당한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -165,7 +165,7 @@
     "answerIndex": 3,
     "explanation": "투자계약증권의 정의이다(자본시장법 제4조 제6항). 새로운 형태의 투자상품을 포괄하기 위한 개념이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -178,7 +178,7 @@
     "answerIndex": 1,
     "explanation": "자기의 계산으로 하면 투자매매업, 타인의 계산으로 매매를 중개·주선하면 투자중개업이다(자본시장법 제6조 제2항·제3항).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -191,7 +191,7 @@
     "answerIndex": 2,
     "explanation": "투자일임업의 정의이다(자본시장법 제6조 제8항). 투자자문업은 투자판단에 관한 자문만 하고, 집합투자업은 여러 투자자의 자금을 모아 운용한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -204,7 +204,7 @@
     "answerIndex": 3,
     "explanation": "집합투자의 정의이다(자본시장법 제6조 제5항). 투자자별로 구분해 운용하는 투자일임과 달리 자금을 모아 함께 운용한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -217,7 +217,7 @@
     "answerIndex": 1,
     "explanation": "제174조는 내부자, 준내부자, 이들로부터 직접 정보를 받은 1차 정보수령자를 대상으로 한다. 2차 이후 정보수령자는 제174조 형사처벌 대상이 아니며, 2015년 시행된 제178조의2(시장질서 교란행위)에 따라 과징금 대상이 될 수 있다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -230,7 +230,7 @@
     "answerIndex": 2,
     "explanation": "시장질서 교란행위는 형사처벌이 아닌 행정제재인 과징금으로 규율한다(자본시장법 제429조의2). 미공개정보 이용·시세조종 등 불공정거래(제174조·제176조 등)는 형사처벌 대상이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -243,7 +243,7 @@
     "answerIndex": 3,
     "explanation": "자본시장법 제180조는 소유하지 않은 상장증권의 매도(무차입 공매도)를 금지한다. 차입 공매도는 법령이 정한 방법과 요건에 따라 허용된다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -256,7 +256,7 @@
     "answerIndex": 1,
     "explanation": "증권의 모집·매출은 발행인이 증권신고서를 금융위원회에 제출해 수리되지 않으면 할 수 없다(자본시장법 제119조 제1항). 신고서의 효력이 생긴 뒤 투자설명서를 교부해 청약을 받는다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -269,7 +269,7 @@
     "answerIndex": 2,
     "explanation": "새로 발행되는 증권은 모집, 이미 발행된 증권은 매출이다(자본시장법 제9조 제7항·제9항). 50인 산정 시 전문투자자 등 일부는 제외하며, 50인 미만에게 권유하면 사모이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -282,7 +282,7 @@
     "answerIndex": 3,
     "explanation": "투자설명서는 청약 권유에 사용하는 공시 서류로, 증권신고서에 기재된 내용과 다른 내용을 표시하거나 중요사항을 빠뜨려서는 안 된다(자본시장법 제123조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -295,7 +295,7 @@
     "answerIndex": 1,
     "explanation": "사업보고서는 사업연도 경과 후 90일 이내에 금융위원회와 거래소에 제출한다(자본시장법 제159조). 반기·분기보고서는 각 기간 경과 후 45일 이내이다(제160조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -308,7 +308,7 @@
     "answerIndex": 2,
     "explanation": "주요사항보고서는 원칙적으로 사유가 발생한 날의 다음 날까지 제출한다(자본시장법 제161조 제1항). 일부 사유는 따로 기한을 정하고 있다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -321,7 +321,7 @@
     "answerIndex": 3,
     "explanation": "증권시장 밖에서 과거 6개월간 10인 이상으로부터 매수 등을 해 본인과 특별관계자의 보유 주식 등이 총수의 5% 이상이 되면(이미 5% 이상인 자의 추가 매수 포함) 공개매수를 해야 한다(자본시장법 제133조 제3항, 시행령 제140조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -334,7 +334,7 @@
     "answerIndex": 1,
     "explanation": "단기매매차익은 해당 법인이 반환을 청구한다. 법인이 청구하지 않으면 주주가 법인에 청구를 요구할 수 있고, 2개월 안에 청구하지 않으면 주주가 법인을 대위해 청구할 수 있다(자본시장법 제172조 제2항).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -347,7 +347,7 @@
     "answerIndex": 2,
     "explanation": "자본시장법 제55조는 금융투자업자와 임직원이 손실보전이나 이익보장을 사전에 약속하거나 사후에 제공하는 행위를 원칙적으로 금지한다. 정당한 사유가 있는 경우 등 법령상 예외만 허용된다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -360,7 +360,7 @@
     "answerIndex": 3,
     "explanation": "자본시장법상 집합투자기구는 투자신탁, 투자회사, 투자유한회사, 투자합자회사, 투자유한책임회사, 투자합자조합, 투자익명조합의 형태가 있다(자본시장법 제9조 제18항). 투자협동조합이라는 형태는 없다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -373,7 +373,7 @@
     "answerIndex": 1,
     "explanation": "주요주주는 의결권 있는 발행주식총수의 10% 이상을 소유한 자 또는 임원 임면 등 주요 경영사항에 사실상 영향력을 행사하는 자이다(자본시장법 제9조 제1항, 금융회사의 지배구조에 관한 법률 제2조 제6호). 5%는 대량보유 보고 기준이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -386,7 +386,7 @@
     "answerIndex": 2,
     "explanation": "2009년 상법 개정으로 주식회사의 최저자본금(5천만원) 제도가 폐지되어 현재는 최저자본금 제한이 없다. 액면주식 1주의 금액은 100원 이상이어야 한다(상법 제329조 제3항).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -399,7 +399,7 @@
     "answerIndex": 3,
     "explanation": "이사의 임기는 3년을 초과하지 못한다. 다만 정관으로 임기 중 최종 결산기에 관한 정기주주총회 종결 시까지 연장할 수 있다(상법 제383조 제2항·제3항).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -412,7 +412,7 @@
     "answerIndex": 1,
     "explanation": "자산총액 2조원 이상인 상장회사는 감사위원회를 설치해야 한다(상법 제542조의11 제1항, 시행령 제37조). 자산총액 1,000억원 이상 상장회사는 상근감사를 두어야 하지만, 요건을 갖춘 감사위원회를 두면 면제된다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -425,7 +425,7 @@
     "answerIndex": 2,
     "explanation": "보통결의는 출석한 주주 의결권의 과반수와 발행주식총수의 4분의 1 이상의 찬성으로 한다(상법 제368조 제1항). 3분의 2·3분의 1은 특별결의 요건이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -438,7 +438,7 @@
     "answerIndex": 3,
     "explanation": "이사는 언제든지 주주총회 특별결의로 해임할 수 있다. 정당한 이유 없이 임기 만료 전에 해임하면 회사는 그 이사에게 손해를 배상해야 한다(상법 제385조 제1항).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -451,7 +451,7 @@
     "answerIndex": 1,
     "explanation": "주주는 소유 주식 수에 비례해 신주를 배정받을 권리가 있다. 정관에 정한 경우로서 신기술 도입, 재무구조 개선 등 경영상 목적을 달성하기 위해 필요한 경우에만 제3자에게 배정할 수 있다(상법 제418조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -464,7 +464,7 @@
     "answerIndex": 2,
     "explanation": "주주의 책임은 그가 가진 주식의 인수가액을 한도로 한다(상법 제331조, 주주 유한책임의 원칙).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -477,7 +477,7 @@
     "answerIndex": 3,
     "explanation": "이사회 결의는 이사 과반수의 출석과 출석이사의 과반수로 한다. 정관으로 그 비율을 높게 정할 수 있다(상법 제391조 제1항).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -490,7 +490,7 @@
     "answerIndex": 1,
     "explanation": "정관 변경은 주주총회 특별결의(출석 주주 의결권의 3분의 2 이상, 발행주식총수의 3분의 1 이상)로 한다(상법 제433조, 제434조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -503,7 +503,7 @@
     "answerIndex": 2,
     "explanation": "주식은 자유롭게 양도할 수 있는 것이 원칙이지만, 정관으로 정하면 양도에 이사회 승인을 받도록 할 수 있다(상법 제335조 제1항).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -516,7 +516,7 @@
     "answerIndex": 3,
     "explanation": "회사가 성립한 후 주식을 발행할 때 정관으로 주주총회에서 결정하기로 정한 경우가 아니면 이사회가 결정한다(상법 제416조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -529,7 +529,7 @@
     "answerIndex": 0,
     "explanation": "감사는 회사 및 자회사의 이사 또는 지배인 기타의 사용인의 직무를 겸하지 못한다(상법 제411조). 감시받는 사람이 스스로를 감시하는 상황을 막기 위해서이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -542,7 +542,7 @@
     "answerIndex": 1,
     "explanation": "감사 선임 시 의결권 없는 주식을 제외한 발행주식총수의 3%를 초과하는 주식을 가진 주주는 그 초과분에 대해 의결권을 행사하지 못한다(상법 제409조 제2항, 이른바 3% 룰).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -555,7 +555,7 @@
     "answerIndex": 2,
     "explanation": "발행주식총수의 100분의 1 이상을 가진 주주는 회사에 이사의 책임을 추궁할 소의 제기를 청구할 수 있고, 회사가 30일 안에 소를 제기하지 않으면 직접 소를 제기할 수 있다(상법 제403조). 상장회사는 6개월 보유 요건 아래 더 낮은 비율의 특례가 있다(상법 제542조의6).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -568,7 +568,7 @@
     "answerIndex": 3,
     "explanation": "집중투표제는 소수주주도 이사를 선임할 수 있도록 하는 제도로, 정관에서 달리 정하지 않으면 일정 지분 이상 주주의 청구로 실시한다(상법 제382조의2).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -581,7 +581,7 @@
     "answerIndex": 0,
     "explanation": "반대주주의 주식매수청구권은 회사의 구조적 변경에 반대하는 주주가 투자를 회수할 수 있게 하는 제도이다(상법 제374조의2, 제522조의3).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -594,7 +594,7 @@
     "answerIndex": 1,
     "explanation": "감사의 임기는 취임 후 3년 내의 최종의 결산기에 관한 정기총회의 종결 시까지로 한다(상법 제410조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -607,7 +607,7 @@
     "answerIndex": 2,
     "explanation": "물적분할은 신설회사 주식을 분할회사가 가져가 모회사-자회사 관계가 되고, 인적분할은 신설회사 주식을 분할회사의 주주들이 지분율대로 나눠 가진다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -620,7 +620,7 @@
     "answerIndex": 3,
     "explanation": "주식의 포괄적 이전은 회사가 주주의 주식 전부를 새로 설립하는 회사에 이전하고, 주주는 그 신설 완전모회사의 주식을 받는 제도이다(상법 제360조의15). 이미 있는 회사를 완전모회사로 하면 주식의 포괄적 교환이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -633,7 +633,7 @@
     "answerIndex": 0,
     "explanation": "이사 등이 회사와 거래하려면 미리 이사회에서 해당 거래에 관한 중요사실을 밝히고 이사회의 승인을 받아야 하며, 이 승인은 이사 3분의 2 이상의 수로써 해야 한다. 거래 내용과 절차는 공정해야 한다(상법 제398조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -646,7 +646,7 @@
     "answerIndex": 1,
     "explanation": "상법 제527조의3에 따라 신주 등이 존속회사 발행주식총수의 10% 이하이면 이사회 승인으로 갈음할 수 있다. 다만 소멸회사 주주에게 주는 금전 등이 순자산의 5%를 넘거나, 발행주식총수 20% 이상 주주가 서면으로 반대하면 주주총회 승인이 필요하다. 소멸회사 총주주의 동의 등은 간이합병(제527조의2)의 요건이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -659,7 +659,7 @@
     "answerIndex": 2,
     "explanation": "액면미달발행은 회사 성립일부터 2년이 지난 후 주주총회 특별결의와 법원의 인가를 얻어 할 수 있다(상법 제417조). 금융위원회 승인은 요건이 아니다. 상장회사는 법원 인가 없이 할 수 있는 특례가 있다(상법 제542조의4).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -672,7 +672,7 @@
     "answerIndex": 3,
     "explanation": "주주 외의 자에게 전환사채를 발행하는 경우 그 발행 가능한 액, 전환 조건 등을 정관에 규정이 없으면 주주총회 특별결의로 정해야 한다(상법 제513조 제3항). 기존 주주의 지분이 희석되기 때문이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -685,7 +685,7 @@
     "answerIndex": 0,
     "explanation": "배당가능이익은 순자산액에서 자본금, 적립된 자본준비금·이익준비금, 그 결산기에 적립할 이익준비금, 대통령령으로 정하는 미실현이익을 공제한 금액이다(상법 제462조 제1항).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -698,7 +698,7 @@
     "answerIndex": 1,
     "explanation": "적기시정조치는 자본적정성 지표가 기준에 미달하면 경영개선권고, 경영개선요구, 경영개선명령 순으로 조치하는 제도이다(금융투자업규정 제3-26조 이하).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -711,7 +711,7 @@
     "answerIndex": 2,
     "explanation": "순자본비율 = (영업용순자본 - 총위험액) ÷ 필요유지자기자본이다. 100% 미만이면 경영개선권고, 50% 미만이면 경영개선요구, 0% 미만이면 경영개선명령 대상이다(금융투자업규정 제3-26조~제3-28조). 150%·120%는 과거 영업용순자본비율(NCR) 체계의 기준이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -724,7 +724,7 @@
     "answerIndex": 3,
     "explanation": "원칙은 15일이며, 주권상장법인 주식의 모집·매출은 10일, 주주배정·제3자배정 방식은 7일, 일반 채무증권은 7일, 보증사채 등 일부 채무증권은 5일이다. 채무증권은 지분증권보다 위험이 작아 기간이 짧다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -737,7 +737,7 @@
     "answerIndex": 0,
     "explanation": "금융위원회는 증권신고서의 형식을 제대로 갖추지 않았거나 중요사항에 관해 거짓 기재 또는 표시가 있거나 중요사항이 기재·표시되지 않은 경우 정정신고서 제출을 요구할 수 있다(자본시장법 제122조). 신고서 수리는 증권의 가치를 보증하지 않는다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -750,7 +750,7 @@
     "answerIndex": 1,
     "explanation": "증권신고서의 효력 발생은 기재사항이 진실 또는 정확하다는 것을 인정하거나 정부가 증권의 가치를 보증·승인하는 효력을 가지지 않는다(자본시장법 제120조 제3항).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -763,7 +763,7 @@
     "answerIndex": 2,
     "explanation": "투자자예탁금은 고유재산과 구분해 증권금융회사에 예치 또는 신탁해야 하며, 누구든지 이를 상계·압류하지 못한다(자본시장법 제74조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -776,7 +776,7 @@
     "answerIndex": 3,
     "explanation": "금융투자업자는 금융투자상품 매매 주문을 최선의 거래조건으로 집행하기 위한 최선집행기준을 마련·공표하고, 정기적으로 그 내용을 점검해야 한다(자본시장법 제68조, 시행령 제66조의2).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -789,7 +789,7 @@
     "answerIndex": 0,
     "explanation": "조사분석자료가 공표된 후 24시간이 지나기 전에 그 자료의 대상 상품을 자기 계산으로 매매하는 것은 금지된다(자본시장법 제71조 제2호). 자료 내용이 시장에 반영되기 전에 회사가 이익을 얻는 것을 막기 위해서이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -802,7 +802,7 @@
     "answerIndex": 1,
     "explanation": "조사분석자료 작성 담당자에게 기업금융업무와 연동된 성과보수를 지급하는 행위는 금지된다(자본시장법 제71조 제5호). 분석의 독립성을 해치기 때문이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -815,7 +815,7 @@
     "answerIndex": 2,
     "explanation": "증권의 인수계약을 체결한 금융투자회사는 그 증권이 상장된 후 40일 이내에 그 증권에 대한 조사분석자료를 공표하거나 특정인에게 제공할 수 없다(자본시장법 제71조 제7호, 시행령 제68조). 인수한 회사가 낙관적 분석으로 주가를 떠받칠 이해상충을 막는 장치이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -828,7 +828,7 @@
     "answerIndex": 3,
     "explanation": "투자권유를 요청받지 않고 방문·전화 등으로 권유하는 것은 원칙적으로 금지되며, 일반금융소비자에 대한 장외파생상품 권유가 대표적이다(금융소비자보호법 제21조, 시행령). 위험이 큰 상품을 충동적으로 계약하는 것을 막기 위해서이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -841,7 +841,7 @@
     "answerIndex": 0,
     "explanation": "투자권유를 거부한 일반금융소비자에게 계속 권유하는 것은 금지되지만, 1개월이 지난 후 다시 권유하거나 다른 종류의 상품을 권유하는 것은 허용된다(금융소비자보호법 제21조, 시행령 제16조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -854,7 +854,7 @@
     "answerIndex": 1,
     "explanation": "투자권유대행인은 위탁받은 금융투자업자를 위해 투자권유만 할 수 있다. 금전·증권 수취, 매매 권한 위탁, 둘 이상 회사와의 위탁계약 등은 금지된다(자본시장법 제51조, 제52조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -867,7 +867,7 @@
     "answerIndex": 2,
     "explanation": "투자자로부터 매매 청약이나 주문을 받지 않고 투자자의 재산으로 매매하는 임의매매는 금지된다(자본시장법 제70조). 투자판단을 위임받아 하는 일임매매와 구분된다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -880,7 +880,7 @@
     "answerIndex": 3,
     "explanation": "과당매매 판단 기준은 수수료 총액, 재산상태·투자목적 적합성, 투자지식·경험에 따른 위험 이해 여부, 개별 매매 권유 내용의 타당성 등이다(금융투자업규정 제4-20조). 종목의 시가총액은 기준이 아니다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -893,7 +893,7 @@
     "answerIndex": 0,
     "explanation": "6대 판매원칙은 적합성 원칙, 적정성 원칙, 설명의무, 불공정영업행위 금지, 부당권유행위 금지, 허위·과장광고 금지이다. 수익률 보장은 오히려 금지되는 행위이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -906,7 +906,7 @@
     "answerIndex": 1,
     "explanation": "투자성 상품 중 청약철회 대상(고난도금융투자상품, 고난도투자일임계약 등)은 계약서류 제공일 또는 계약체결일부터 7일 이내에 철회할 수 있다(금융소비자보호법 제46조). 대출성 상품은 14일이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -919,7 +919,7 @@
     "answerIndex": 2,
     "explanation": "판매원칙을 위반한 계약은 계약체결일부터 5년 이내 범위에서 위법계약 사실을 안 날부터 1년 이내에 해지를 요구할 수 있다(금융소비자보호법 제47조, 시행령 제38조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -932,7 +932,7 @@
     "answerIndex": 3,
     "explanation": "금융소비자보호법은 주요 판매원칙 위반 시 위반행위와 관련된 계약으로 얻은 수입 등의 100분의 50 이내에서 과징금을 부과할 수 있도록 한다(금융소비자보호법 제57조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -945,7 +945,7 @@
     "answerIndex": 0,
     "explanation": "설명의무 위반에 따른 손해배상 청구에서는 고의·과실에 대한 입증책임이 판매업자에게 전환된다(금융소비자보호법 제44조 제2항).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -958,7 +958,7 @@
     "answerIndex": 1,
     "explanation": "준법감시인은 내부통제기준 준수 여부를 점검하고 위반을 조사해 감사위원회 또는 감사에게 보고한다(금융회사의 지배구조에 관한 법률 제25조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -971,7 +971,7 @@
     "answerIndex": 2,
     "explanation": "준법감시인을 임면하려면 이사회 의결을 거쳐야 하며, 해임하는 경우에는 이사 총수의 3분의 2 이상의 찬성으로 의결한다(금융회사의 지배구조에 관한 법률 제25조 제3항). 독립성을 보장하기 위한 장치이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -984,7 +984,7 @@
     "answerIndex": 3,
     "explanation": "금융투자업자는 대주주(특수관계인 포함)에게 신용공여를 할 수 없는 것이 원칙이며, 법령상 예외만 허용된다(자본시장법 제34조 제2항). 대주주의 사금고화를 막기 위해서이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -997,7 +997,7 @@
     "answerIndex": 0,
     "explanation": "투자매매업자 등은 일반투자자가 위험회피 목적의 거래를 하는 경우에 한해 일반투자자와 장외파생상품 매매를 할 수 있다(자본시장법 제166조의2).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1010,7 +1010,7 @@
     "answerIndex": 1,
     "explanation": "투자성 상품 광고에서 손실보전이나 이익보장이 되는 것으로 오인하게 하는 행위는 금지된다(금융소비자보호법 제22조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1023,7 +1023,7 @@
     "answerIndex": 2,
     "explanation": "신의성실의 원칙은 직무윤리의 기본 원칙이자 민법 제2조, 자본시장법 제37조 제1항(금융투자업자는 신의성실의 원칙에 따라 공정하게 영업해야 한다)에 규정된 법적 의무이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1036,7 +1036,7 @@
     "answerIndex": 3,
     "explanation": "고객우선의 원칙에 따라 고객의 이익을 가장 먼저 보호하고, 그다음 회사의 이익, 마지막으로 임직원 개인의 이익 순으로 고려한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1049,7 +1049,7 @@
     "answerIndex": 0,
     "explanation": "선관주의의무는 자기 재산을 관리할 때보다 높은, 해당 직업 종사자에게 일반적으로 요구되는 주의를 기울여야 하는 의무이다(자본시장법 제79조, 제96조, 제102조 등).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1062,7 +1062,7 @@
     "answerIndex": 1,
     "explanation": "업무와 관련해 사회 통념상 허용 범위를 넘는 재산상 이익을 주거나 받는 것은 공정한 업무 수행을 해치므로 금지되며, 금융투자회사의 영업 및 업무에 관한 규정 등에서 구체적으로 제한한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1075,7 +1075,7 @@
     "answerIndex": 2,
     "explanation": "회사의 재산은 회사의 이익을 위해서만 사용해야 하며, 사적으로 사용하거나 유출하는 것은 회사에 대한 의무 위반이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1088,7 +1088,7 @@
     "answerIndex": 3,
     "explanation": "판매 후에도 보고 및 기록 유지 의무, 해피콜 등 사후 점검, 고객 민원 처리 등 소비자보호 의무가 계속된다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1101,7 +1101,7 @@
     "answerIndex": 0,
     "explanation": "직무윤리 위반은 자율규제 제재, 행정제재, 민사·형사책임, 그리고 고객과 시장의 신뢰 상실이라는 시장의 통제로 이어질 수 있다. 많은 직무윤리가 법적 의무로도 규정되어 있다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1114,7 +1114,7 @@
     "answerIndex": 1,
     "explanation": "고객 정보는 비밀유지 의무와 개인정보 보호법, 신용정보법, 금융실명법 등에 따라 보호해야 하며, 업무 목적 범위 안에서만 필요한 사람에게 제공한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1127,7 +1127,7 @@
     "answerIndex": 2,
     "explanation": "내부제보제도(whistle-blowing)는 위법·부당 행위를 신고하도록 하는 제도로, 제보자의 신분을 보호하고 불이익을 주지 않아야 한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1140,7 +1140,7 @@
     "answerIndex": 3,
     "explanation": "품위유지 의무는 금융투자업 종사자가 신뢰를 바탕으로 일하는 만큼 직무 안팎에서 신용과 품위를 손상하는 행위를 하지 않을 의무이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1153,7 +1153,7 @@
     "answerIndex": 0,
     "explanation": "시세조종, 미공개정보 이용, 시장질서 교란행위 등은 가격 형성을 왜곡하고 시장 전체의 신뢰를 해친다. 종사자는 이런 행위에 가담하거나 이를 돕지 않아야 한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1166,7 +1166,7 @@
     "answerIndex": 1,
     "explanation": "상사의 부당한 지시도 직무윤리 위반을 정당화하지 못한다. 위법·부당한 지시는 거부하고 내부통제 절차를 이용해야 한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1179,7 +1179,7 @@
     "answerIndex": 2,
     "explanation": "대외활동은 회사의 신뢰와 이해상충에 영향을 줄 수 있으므로 사전 승인 등 내부 절차를 따르고, 개인 의견과 회사 의견을 구분하며, 불확실한 사항을 단정적으로 말하지 않아야 한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1192,7 +1192,7 @@
     "answerIndex": 3,
     "explanation": "회사에 대한 비밀유지 의무는 고용관계가 끝난 뒤에도 계속되며, 재직 중 작성한 자료와 업무 관련 정보는 회사의 재산이므로 반출해서는 안 된다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1205,7 +1205,7 @@
     "answerIndex": 0,
     "explanation": "소비자보호는 개발-판매-사후관리 전 단계에 걸쳐 이루어진다. 개발 단계에서는 소비자 영향 분석과 내부 검토 절차를 거쳐야 한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1218,7 +1218,7 @@
     "answerIndex": 1,
     "explanation": "투자권유는 합리적 근거에 기초하고 사실과 의견을 구분해야 한다. 불확실한 사항을 단정적으로 판단하거나 확실하다고 오인하게 하는 것은 부당권유이다(금융소비자보호법 제21조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1231,7 +1231,7 @@
     "answerIndex": 2,
     "explanation": "금융투자업은 고객 자산을 다루고, 상품에 투자성(원본 손실 가능성)이 있으며, 정보 비대칭이 커서 신뢰가 무너지면 고객과 시장 모두 큰 피해를 입는다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1244,7 +1244,7 @@
     "answerIndex": 3,
     "explanation": "중요한 사실을 빠뜨리거나 왜곡해 고객의 판단을 그르치게 하는 것은 설명의무와 정확한 정보 제공 의무 위반이다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1257,7 +1257,7 @@
     "answerIndex": 0,
     "explanation": "직무 수행 과정에서 생산한 자료와 정보는 회사의 재산이다. 회사의 승인 없이 외부로 가져가거나 개인적으로 이용하면 회사에 대한 의무를 위반한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1270,7 +1270,7 @@
     "answerIndex": 1,
     "explanation": "금융투자업자는 이해상충 발생 가능성을 파악·평가하고 내부통제기준에 따라 관리해야 한다. 가능성이 있으면 투자자에게 알리고 문제가 없는 수준으로 낮춘 뒤 거래하며, 낮추기 어려우면 거래를 하지 않아야 한다(자본시장법 제44조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1283,7 +1283,7 @@
     "answerIndex": 2,
     "explanation": "임직원의 자기매매는 자기 명의로, 원칙적으로 하나의 투자중개업자를 통해 하나의 계좌로 해야 하며, 매매명세를 회사에 정기적으로 통지하고 회사가 정한 기준과 절차를 따라야 한다(자본시장법 제63조).",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   },
   {
@@ -1296,7 +1296,7 @@
     "answerIndex": 3,
     "explanation": "직무윤리는 투자 관련 직무에 종사하는 모든 사람에게 적용되며, 고용 형태·보수 여부와 관계가 없다. 아직 계약을 맺지 않은 잠재적 고객에 대해서도 지켜야 한다.",
     "source": "자체 출제",
-    "reviewed": false,
+    "reviewed": true,
     "lawAsOf": "2026-12"
   }
 ]
