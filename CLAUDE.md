@@ -54,6 +54,7 @@ npx vitest run -t "만점"                     # 테스트 이름으로 필터
 - 스키마는 `supabase/migrations/*.sql`을 파일명 순서대로 실행한다(CLI 없이 Supabase SQL Editor). 확인 쿼리는 `supabase/manual_checks.sql`.
 - `scores`는 RLS로 조회만 공개하고(`device_id` 컬럼 제외 컬럼 단위 grant), 쓰기는 `security definer` RPC `submit_score`로만 받는다. 이 RPC가 값 범위, 같은 기기 10초 제한(advisory lock으로 직렬화), id 멱등 처리를 한다.
 - 랭킹 조회는 `get_leaderboard(p_board, p_limit, p_period)`, `get_player_rank(p_board, p_nickname, p_period)` (`p_period` 기본 'ALL', 내부적으로 `ranked_board`).
+- 닉네임 금칙어는 `lib/bannedWords.ts`와 `20261205160000_nickname_filter.sql`(insert/update 트리거, `INVALID_RECORD` 접두어)에 같은 목록이 있고 `bannedWords.test.ts`가 일치를 검사한다. 관리용 조회·삭제 쿼리는 `supabase/admin_queries.sql`.
 - 키는 `.env.local`(gitignore됨)에만 둔다. `.env.example` 참고. Vercel에는 같은 이름의 환경 변수로 넣고(`vercel.json`에 빌드·SPA rewrite 설정), `VITE_` 값은 빌드 시점에 들어가므로 바꾸면 재배포.
 
 ## 퀴즈 문제 교차 검증 가이드라인

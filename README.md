@@ -128,9 +128,31 @@ CLI 없이 Supabase 대시보드의 **SQL Editor**에서 파일 내용을 붙여
 
 1. `supabase/migrations/20261205120000_create_scores.sql` — `scores` 테이블, RLS, 저장 RPC `submit_score`(점수 범위 검사·같은 기기 10초 제한·멱등 처리), 랭킹 view와 조회 함수
 2. `supabase/migrations/20261205140000_ranking_period.sql` — 랭킹 기간 필터(전체 / 이번 주, Asia/Seoul 월요일 00:00 기준)로 조회 함수 교체
-3. `supabase/manual_checks.sql` — 확인용 쿼리. 각 블록 주석에 적힌 기대 결과와 맞는지 본다 (검증 데이터는 `rollback`으로 지워진다)
+3. `supabase/migrations/20261205160000_nickname_filter.sql` — 닉네임 금칙어 서버 검사 (앱을 거치지 않은 저장도 막음)
+4. `supabase/manual_checks.sql` — 확인용 쿼리. 각 블록 주석에 적힌 기대 결과와 맞는지 본다 (검증 데이터는 `rollback`으로 지워진다)
+
+랭킹 기록 조회·정리(도배·조작 의심 기록 찾기, 닉네임·기기·기간별 삭제)는 `supabase/admin_queries.sql`을 쓴다. 삭제 쿼리는 실수 방지를 위해 주석 처리되어 있다.
 
 2번을 실행하기 전에도 앱은 동작하지만, 랭킹 화면의 '이번 주'만 불러오기 오류가 난다.
+
+## 운영 팁
+
+### Supabase 키 이름
+Supabase 대시보드(**Project Settings → API Keys**)에서는 공개용 키가 **Publishable key**(`sb_publishable_…`)로 표시된다. 예전 이름인 **anon public** 키(`eyJ…`, Legacy API Keys 탭)와 같은 역할이며 둘 중 하나를 `VITE_SUPABASE_ANON_KEY`에 넣는다.
+**Secret key(`sb_secret_…`)와 `service_role` 키는 절대 GitHub·README·Vercel·`.env.local`에 넣지 않는다.** 이 키가 새면 RLS를 포함한 모든 보호 장치가 무력화된다.
+
+### 무료 플랜
+- **Vercel Hobby**: 개인·비상업용 무료. 카드 등록이 없어 한도를 넘어도 자동 과금되지 않는다. 광고·유료 서비스 등 상업적으로 쓰면 Pro 플랜이 필요하다.
+- **Supabase Free**: 일정 기간(보통 1주일) 접속이 없으면 프로젝트가 **일시정지**될 수 있다. 이때 퀴즈는 열리지만 랭킹 저장·조회가 실패한다. 대시보드에서 프로젝트를 열고 **Restore**를 누르면 기록 그대로 복구된다.
+- 정확한 한도는 바뀔 수 있으니 https://vercel.com/pricing , https://supabase.com/pricing 에서 확인한다.
+
+### 같은 Wi-Fi의 다른 기기에서 개발 서버 열기
+`start-server.bat`(또는 `npm run dev:lan`)을 실행하고, 창에 나오는 `Network:` 주소(`http://192.168.x.x:5173`)로 접속한다. 처음 실행할 때 **Windows 방화벽** 알림이 뜨면 Node.js를 **개인 네트워크**에만 허용한다. 개발 서버는 이 PC가 켜져 있을 때만 동작하며, 인터넷 어디서나 쓰려면 배포 주소를 쓴다.
+
+### 보안 메모
+- 이 저장소는 공개되어도 안전하도록 만들었다. Supabase URL과 Publishable 키는 원래 브라우저에 노출되는 값이고, 데이터는 RLS와 저장 함수(`submit_score`)의 검사로 보호한다 (테이블 직접 읽기·쓰기 차단, 점수 범위 검사, 같은 기기 10초 제한, 닉네임 금칙어).
+- 한계: 범위 안의 그럴듯한 가짜 점수나 기기 ID를 바꿔 가며 하는 도배는 완전히 막지 못한다. `supabase/admin_queries.sql`로 찾아 지운다.
+- 닉네임 금칙어 목록은 `src/lib/bannedWords.ts`와 `supabase/migrations/20261205160000_nickname_filter.sql` 두 곳에 있다. 바꿀 때는 둘 다 바꾸고(테스트가 일치 여부를 검사한다) SQL을 Supabase에서 다시 실행한다.
 
 ## 문제 추가
 
